@@ -1,0 +1,49 @@
+body {
+  font-family: Arial;
+  background: linear-gradient(#283048, #859398);
+  text-align: center;
+  color: white;
+}
+
+.box {
+  background: white;
+  color: black;
+  width: 420px;
+  margin: 20px auto;
+  padding: 20px;
+  border-radius: 10px;
+}
+
+input, select, button {
+  width: 90%;
+  padding: 8px;
+  margin: 6px;
+}
+
+#students {
+  display: grid;
+  grid-template-columns: repeat(6, 1fr);
+  gap: 6px;
+}
+
+#students label {
+  background: #f0f0f0;
+  padding: 6px;
+  border-radius: 6px;
+  color: black;
+}
+
+table {
+  margin: auto;
+  background: white;
+  color: black;
+  border-collapse: collapse;
+}
+
+td, th {
+  padding: 8px;
+  border: 1px solid black;
+}
+
+.alert { color: red; font-weight: bold; }
+.ok { color: green; font-weight: bold; }

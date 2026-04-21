@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h2>Student Attendance Dashboard</h2>
+
+<div class="box">
+  <input type="date" id="fromDate">
+  <input type="date" id="toDate">
+  <button onclick="loadStudentAttendance()">Filter</button>
+</div>
+
+<table>
+  <tr>
+    <th>Subject</th>
+    <th>Present</th>
+    <th>Total</th>
+    <th>Percentage</th>
+    <th>Status</th>
+  </tr>
+  <tbody id="table"></tbody>
+</table>
+
+<script src="script.js"></script>
+</body>
+</html>

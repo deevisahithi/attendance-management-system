@@ -1,0 +1,7043 @@
+{
+  "attendance": {
+    "21BBA6301": {
+      "accounts": [
+        {
+          "date": "2026-01-25",
+          "period": "1",
+          "status": "Absent"
+        },
+        {
+          "date": "2026-01-25",
+          "period": "4",
+          "status": "Absent"
+        }
+      ]
+    },
+    "21BBA6302": {
+      "accounts": [
+        {
+          "date": "2026-01-25",
+          "period": "1",
+          "status": "Absent"
+        },
+        {
+          "date": "2026-01-25",
+          "period": "4",
+          "status": "Absent"
+        }
+      ]
+    },
+    "21BBA6303": {
+      "accounts": [
+        {
+          "date": "2026-01-25",
+          "period": "1",
+          "status": "Present"
+        },
+        {
+          "date": "2026-01-25",
+          "period": "4",
+          "status": "Present"
+        }
+      ]
+    },
+    "21BBA6304": {
+      "accounts": [
+        {
+          "date": "2026-01-25",
+          "period": "1",
+          "status": "Present"
+        },
+        {
+          "date": "2026-01-25",
+          "period": "4",
+          "status": "Present"
+        }
+      ]
+    },
+    "21BBA6305": {
+      "accounts": [
+        {
+          "date": "2026-01-25",
+          "period": "1",
+          "status": "Present"
+        },
+        {
+          "date": "2026-01-25",
+          "period": "4",
+          "status": "Present"
+        }
+      ]
+    },
+    "21BBA6306": {
+      "accounts": [
+        {
+          "date": "2026-01-25",
+          "period": "1",
+          "status": "Present"
+        },
+        {
+          "date": "2026-01-25",
+          "period": "4",
+          "status": "Present"
+        }
+      ]
+    },
+    "21BBA6307": {
+      "accounts": [
+        {
+          "date": "2026-01-25",
+          "period": "1",
+          "status": "Present"
+        },
+        {
+          "date": "2026-01-25",
+          "period": "4",
+          "status": "Present"
+        }
+      ]
+    },
+    "21BBA6308": {
+      "accounts": [
+        {
+          "date": "2026-01-25",
+          "period": "1",
+          "status": "Present"
+        },
+        {
+          "date": "2026-01-25",
+          "period": "4",
+          "status": "Present"
+        }
+      ]
+    },
+    "21BBA6309": {
+      "accounts": [
+        {
+          "date": "2026-01-25",
+          "period": "1",
+          "status": "Absent"
+        },
+        {
+          "date": "2026-01-25",
+          "period": "4",
+          "status": "Absent"
+        }
+      ]
+    },
+    "21BBA6310": {
+      "accounts": [
+        {
+          "date": "2026-01-25",
+          "period": "1",
+          "status": "Present"
+        },
+        {
+          "date": "2026-01-25",
+          "period": "4",
+          "status": "Present"
+        }
+      ]
+    },
+    "21BBA6311": {
+      "accounts": [
+        {
+          "date": "2026-01-25",
+          "period": "1",
+          "status": "Present"
+        },
+        {
+          "date": "2026-01-25",
+          "period": "4",
+          "status": "Present"
+        }
+      ]
+    },
+    "21BBA6312": {
+      "accounts": [
+        {
+          "date": "2026-01-25",
+          "period": "1",
+          "status": "Present"
+        },
+        {
+          "date": "2026-01-25",
+          "period": "4",
+          "status": "Present"
+        }
+      ]
+    },
+    "21BBA6313": {
+      "accounts": [
+        {
+          "date": "2026-01-25",
+          "period": "1",
+          "status": "Present"
+        },
+        {
+          "date": "2026-01-25",
+          "period": "4",
+          "status": "Present"
+        }
+      ]
+    },
+    "21BBA6314": {
+      "accounts": [
+        {
+          "date": "2026-01-25",
+          "period": "1",
+          "status": "Present"
+        },
+        {
+          "date": "2026-01-25",
+          "period": "4",
+          "status": "Present"
+        }
+      ]
+    },
+    "21BBA6315": {
+      "accounts": [
+        {
+          "date": "2026-01-25",
+          "period": "1",
+          "status": "Present"
+        },
+        {
+          "date": "2026-01-25",
+          "period": "4",
+          "status": "Present"
+        }
+      ]
+    },
+    "21BBA6316": {
+      "accounts": [
+        {
+          "date": "2026-01-25",
+          "period": "1",
+          "status": "Present"
+        },
+        {
+          "date": "2026-01-25",
+          "period": "4",
+          "status": "Present"
+        }
+      ]
+    },
+    "21BBA6317": {
+      "accounts": [
+        {
+          "date": "2026-01-25",
+          "period": "1",
+          "status": "Present"
+        },
+        {
+          "date": "2026-01-25",
+          "period": "4",
+          "status": "Present"
+        }
+      ]
+    },
+    "21BBA6318": {
+      "accounts": [
+        {
+          "date": "2026-01-25",
+          "period": "1",
+          "status": "Present"
+        },
+        {
+          "date": "2026-01-25",
+          "period": "4",
+          "status": "Present"
+        }
+      ]
+    },
+    "21BBA6319": {
+      "accounts": [
+        {
+          "date": "2026-01-25",
+          "period": "1",
+          "status": "Present"
+        },
+        {
+          "date": "2026-01-25",
+          "period": "4",
+          "status": "Present"
+        }
+      ]
+    },
+    "21BBA6320": {
+      "accounts": [
+        {
+          "date": "2026-01-25",
+          "period": "1",
+          "status": "Present"
+        },
+        {
+          "date": "2026-01-25",
+          "period": "4",
+          "status": "Present"
+        }
+      ]
+    },
+    "21BBA6321": {
+      "accounts": [
+        {
+          "date": "2026-01-25",
+          "period": "1",
+          "status": "Present"
+        },
+        {
+          "date": "2026-01-25",
+          "period": "4",
+          "status": "Present"
+        }
+      ]
+    },
+    "21BBA6322": {
+      "accounts": [
+        {
+          "date": "2026-01-25",
+          "period": "1",
+          "status": "Absent"
+        },
+        {
+          "date": "2026-01-25",
+          "period": "4",
+          "status": "Absent"
+        }
+      ]
+    },
+    "21BBA6323": {
+      "accounts": [
+        {
+          "date": "2026-01-25",
+          "period": "1",
+          "status": "Present"
+        },
+        {
+          "date": "2026-01-25",
+          "period": "4",
+          "status": "Present"
+        }
+      ]
+    },
+    "21BBA6324": {
+      "accounts": [
+        {
+          "date": "2026-01-25",
+          "period": "1",
+          "status": "Present"
+        },
+        {
+          "date": "2026-01-25",
+          "period": "4",
+          "status": "Present"
+        }
+      ]
+    },
+    "21BBA6325": {
+      "accounts": [
+        {
+          "date": "2026-01-25",
+          "period": "1",
+          "status": "Present"
+        },
+        {
+          "date": "2026-01-25",
+          "period": "4",
+          "status": "Present"
+        }
+      ]
+    },
+    "21BBA6326": {
+      "accounts": [
+        {
+          "date": "2026-01-25",
+          "period": "1",
+          "status": "Present"
+        },
+        {
+          "date": "2026-01-25",
+          "period": "4",
+          "status": "Present"
+        }
+      ]
+    },
+    "21BBA6327": {
+      "accounts": [
+        {
+          "date": "2026-01-25",
+          "period": "1",
+          "status": "Present"
+        },
+        {
+          "date": "2026-01-25",
+          "period": "4",
+          "status": "Present"
+        }
+      ]
+    },
+    "21BBA6328": {
+      "accounts": [
+        {
+          "date": "2026-01-25",
+          "period": "1",
+          "status": "Present"
+        },
+        {
+          "date": "2026-01-25",
+          "period": "4",
+          "status": "Present"
+        }
+      ]
+    },
+    "21BBA6329": {
+      "accounts": [
+        {
+          "date": "2026-01-25",
+          "period": "1",
+          "status": "Present"
+        },
+        {
+          "date": "2026-01-25",
+          "period": "4",
+          "status": "Present"
+        }
+      ]
+    },
+    "21BBA6330": {
+      "accounts": [
+        {
+          "date": "2026-01-25",
+          "period": "1",
+          "status": "Present"
+        },
+        {
+          "date": "2026-01-25",
+          "period": "4",
+          "status": "Present"
+        }
+      ]
+    },
+    "21BBA6331": {
+      "accounts": [
+        {
+          "date": "2026-01-25",
+          "period": "1",
+          "status": "Present"
+        },
+        {
+          "date": "2026-01-25",
+          "period": "4",
+          "status": "Present"
+        }
+      ]
+    },
+    "21BBA6332": {
+      "accounts": [
+        {
+          "date": "2026-01-25",
+          "period": "1",
+          "status": "Present"
+        },
+        {
+          "date": "2026-01-25",
+          "period": "4",
+          "status": "Present"
+        }
+      ]
+    },
+    "21BBA6333": {
+      "accounts": [
+        {
+          "date": "2026-01-25",
+          "period": "1",
+          "status": "Present"
+        },
+        {
+          "date": "2026-01-25",
+          "period": "4",
+          "status": "Present"
+        }
+      ]
+    },
+    "21BBA6334": {
+      "accounts": [
+        {
+          "date": "2026-01-25",
+          "period": "1",
+          "status": "Present"
+        },
+        {
+          "date": "2026-01-25",
+          "period": "4",
+          "status": "Present"
+        }
+      ]
+    },
+    "21BBA6335": {
+      "accounts": [
+        {
+          "date": "2026-01-25",
+          "period": "1",
+          "status": "Present"
+        },
+        {
+          "date": "2026-01-25",
+          "period": "4",
+          "status": "Present"
+        }
+      ]
+    },
+    "21BBA6336": {
+      "accounts": [
+        {
+          "date": "2026-01-25",
+          "period": "1",
+          "status": "Present"
+        },
+        {
+          "date": "2026-01-25",
+          "period": "4",
+          "status": "Present"
+        }
+      ]
+    },
+    "21BBA6337": {
+      "accounts": [
+        {
+          "date": "2026-01-25",
+          "period": "1",
+          "status": "Present"
+        },
+        {
+          "date": "2026-01-25",
+          "period": "4",
+          "status": "Present"
+        }
+      ]
+    },
+    "21BBA6338": {
+      "accounts": [
+        {
+          "date": "2026-01-25",
+          "period": "1",
+          "status": "Present"
+        },
+        {
+          "date": "2026-01-25",
+          "period": "4",
+          "status": "Present"
+        }
+      ]
+    },
+    "21BBA6339": {
+      "accounts": [
+        {
+          "date": "2026-01-25",
+          "period": "1",
+          "status": "Present"
+        },
+        {
+          "date": "2026-01-25",
+          "period": "4",
+          "status": "Present"
+        }
+      ]
+    },
+    "21BBA6340": {
+      "accounts": [
+        {
+          "date": "2026-01-25",
+          "period": "1",
+          "status": "Present"
+        },
+        {
+          "date": "2026-01-25",
+          "period": "4",
+          "status": "Present"
+        }
+      ]
+    },
+    "21BBA6341": {
+      "accounts": [
+        {
+          "date": "2026-01-25",
+          "period": "1",
+          "status": "Present"
+        },
+        {
+          "date": "2026-01-25",
+          "period": "4",
+          "status": "Present"
+        }
+      ]
+    },
+    "21BBA6342": {
+      "accounts": [
+        {
+          "date": "2026-01-25",
+          "period": "1",
+          "status": "Present"
+        },
+        {
+          "date": "2026-01-25",
+          "period": "4",
+          "status": "Present"
+        }
+      ]
+    },
+    "21BBA6343": {
+      "accounts": [
+        {
+          "date": "2026-01-25",
+          "period": "1",
+          "status": "Present"
+        },
+        {
+          "date": "2026-01-25",
+          "period": "4",
+          "status": "Present"
+        }
+      ]
+    },
+    "21BBA6344": {
+      "accounts": [
+        {
+          "date": "2026-01-25",
+          "period": "1",
+          "status": "Present"
+        },
+        {
+          "date": "2026-01-25",
+          "period": "4",
+          "status": "Present"
+        }
+      ]
+    },
+    "21BBA6345": {
+      "accounts": [
+        {
+          "date": "2026-01-25",
+          "period": "1",
+          "status": "Present"
+        },
+        {
+          "date": "2026-01-25",
+          "period": "4",
+          "status": "Present"
+        }
+      ]
+    },
+    "21BBA6346": {
+      "accounts": [
+        {
+          "date": "2026-01-25",
+          "period": "1",
+          "status": "Present"
+        },
+        {
+          "date": "2026-01-25",
+          "period": "4",
+          "status": "Present"
+        }
+      ]
+    },
+    "21BBA6347": {
+      "accounts": [
+        {
+          "date": "2026-01-25",
+          "period": "1",
+          "status": "Present"
+        },
+        {
+          "date": "2026-01-25",
+          "period": "4",
+          "status": "Present"
+        }
+      ]
+    },
+    "21BBA6348": {
+      "accounts": [
+        {
+          "date": "2026-01-25",
+          "period": "1",
+          "status": "Present"
+        },
+        {
+          "date": "2026-01-25",
+          "period": "4",
+          "status": "Present"
+        }
+      ]
+    },
+    "21BBA6349": {
+      "accounts": [
+        {
+          "date": "2026-01-25",
+          "period": "1",
+          "status": "Present"
+        },
+        {
+          "date": "2026-01-25",
+          "period": "4",
+          "status": "Present"
+        }
+      ]
+    },
+    "21BBA6350": {
+      "accounts": [
+        {
+          "date": "2026-01-25",
+          "period": "1",
+          "status": "Present"
+        },
+        {
+          "date": "2026-01-25",
+          "period": "4",
+          "status": "Present"
+        }
+      ]
+    },
+    "21BBA6351": {
+      "accounts": [
+        {
+          "date": "2026-01-25",
+          "period": "1",
+          "status": "Present"
+        },
+        {
+          "date": "2026-01-25",
+          "period": "4",
+          "status": "Present"
+        }
+      ]
+    },
+    "21BBA6352": {
+      "accounts": [
+        {
+          "date": "2026-01-25",
+          "period": "1",
+          "status": "Present"
+        },
+        {
+          "date": "2026-01-25",
+          "period": "4",
+          "status": "Present"
+        }
+      ]
+    },
+    "21BBA6353": {
+      "accounts": [
+        {
+          "date": "2026-01-25",
+          "period": "1",
+          "status": "Present"
+        },
+        {
+          "date": "2026-01-25",
+          "period": "4",
+          "status": "Present"
+        }
+      ]
+    },
+    "21BBA6354": {
+      "accounts": [
+        {
+          "date": "2026-01-25",
+          "period": "1",
+          "status": "Present"
+        },
+        {
+          "date": "2026-01-25",
+          "period": "4",
+          "status": "Present"
+        }
+      ]
+    },
+    "21BBA6355": {
+      "accounts": [
+        {
+          "date": "2026-01-25",
+          "period": "1",
+          "status": "Present"
+        },
+        {
+          "date": "2026-01-25",
+          "period": "4",
+          "status": "Present"
+        }
+      ]
+    },
+    "21BBA6356": {
+      "accounts": [
+        {
+          "date": "2026-01-25",
+          "period": "1",
+          "status": "Present"
+        },
+        {
+          "date": "2026-01-25",
+          "period": "4",
+          "status": "Present"
+        }
+      ]
+    },
+    "21BBA6357": {
+      "accounts": [
+        {
+          "date": "2026-01-25",
+          "period": "1",
+          "status": "Present"
+        },
+        {
+          "date": "2026-01-25",
+          "period": "4",
+          "status": "Present"
+        }
+      ]
+    },
+    "21BBA6358": {
+      "accounts": [
+        {
+          "date": "2026-01-25",
+          "period": "1",
+          "status": "Present"
+        },
+        {
+          "date": "2026-01-25",
+          "period": "4",
+          "status": "Present"
+        }
+      ]
+    },
+    "21BBA6359": {
+      "accounts": [
+        {
+          "date": "2026-01-25",
+          "period": "1",
+          "status": "Present"
+        },
+        {
+          "date": "2026-01-25",
+          "period": "4",
+          "status": "Present"
+        }
+      ]
+    },
+    "21BBA6360": {
+      "accounts": [
+        {
+          "date": "2026-01-25",
+          "period": "1",
+          "status": "Present"
+        },
+        {
+          "date": "2026-01-25",
+          "period": "4",
+          "status": "Present"
+        }
+      ]
+    },
+    "21CSE181": {
+      "ds": [
+        {
+          "date": "2026-01-25",
+          "period": "1",
+          "status": "Absent"
+        },
+        {
+          "date": "2026-01-25",
+          "period": "4",
+          "status": "Absent"
+        },
+        {
+          "date": "2026-01-25",
+          "period": "7",
+          "status": "Absent"
+        }
+      ],
+      "fp": [
+        {
+          "date": "2026-01-25",
+          "period": "5",
+          "status": "Absent"
+        }
+      ],
+      "daa": [
+        {
+          "date": "2026-02-09",
+          "period": "1",
+          "status": "Present"
+        }
+      ]
+    },
+    "21CSE182": {
+      "ds": [
+        {
+          "date": "2026-01-25",
+          "period": "1",
+          "status": "Present"
+        },
+        {
+          "date": "2026-01-25",
+          "period": "4",
+          "status": "Present"
+        },
+        {
+          "date": "2026-01-25",
+          "period": "7",
+          "status": "Present"
+        }
+      ],
+      "fp": [
+        {
+          "date": "2026-01-25",
+          "period": "5",
+          "status": "Present"
+        }
+      ],
+      "daa": [
+        {
+          "date": "2026-02-09",
+          "period": "1",
+          "status": "Absent"
+        }
+      ]
+    },
+    "21CSE183": {
+      "ds": [
+        {
+          "date": "2026-01-25",
+          "period": "1",
+          "status": "Present"
+        },
+        {
+          "date": "2026-01-25",
+          "period": "4",
+          "status": "Present"
+        },
+        {
+          "date": "2026-01-25",
+          "period": "7",
+          "status": "Present"
+        }
+      ],
+      "fp": [
+        {
+          "date": "2026-01-25",
+          "period": "5",
+          "status": "Present"
+        }
+      ],
+      "daa": [
+        {
+          "date": "2026-02-09",
+          "period": "1",
+          "status": "Present"
+        }
+      ]
+    },
+    "21CSE184": {
+      "ds": [
+        {
+          "date": "2026-01-25",
+          "period": "1",
+          "status": "Present"
+        },
+        {
+          "date": "2026-01-25",
+          "period": "4",
+          "status": "Present"
+        },
+        {
+          "date": "2026-01-25",
+          "period": "7",
+          "status": "Present"
+        }
+      ],
+      "fp": [
+        {
+          "date": "2026-01-25",
+          "period": "5",
+          "status": "Absent"
+        }
+      ],
+      "daa": [
+        {
+          "date": "2026-02-09",
+          "period": "1",
+          "status": "Present"
+        }
+      ]
+    },
+    "21CSE185": {
+      "ds": [
+        {
+          "date": "2026-01-25",
+          "period": "1",
+          "status": "Present"
+        },
+        {
+          "date": "2026-01-25",
+          "period": "4",
+          "status": "Present"
+        },
+        {
+          "date": "2026-01-25",
+          "period": "7",
+          "status": "Present"
+        }
+      ],
+      "fp": [
+        {
+          "date": "2026-01-25",
+          "period": "5",
+          "status": "Present"
+        }
+      ],
+      "daa": [
+        {
+          "date": "2026-02-09",
+          "period": "1",
+          "status": "Present"
+        }
+      ]
+    },
+    "21CSE186": {
+      "ds": [
+        {
+          "date": "2026-01-25",
+          "period": "1",
+          "status": "Present"
+        },
+        {
+          "date": "2026-01-25",
+          "period": "4",
+          "status": "Present"
+        },
+        {
+          "date": "2026-01-25",
+          "period": "7",
+          "status": "Present"
+        }
+      ],
+      "fp": [
+        {
+          "date": "2026-01-25",
+          "period": "5",
+          "status": "Present"
+        }
+      ],
+      "daa": [
+        {
+          "date": "2026-02-09",
+          "period": "1",
+          "status": "Present"
+        }
+      ]
+    },
+    "21CSE187": {
+      "ds": [
+        {
+          "date": "2026-01-25",
+          "period": "1",
+          "status": "Present"
+        },
+        {
+          "date": "2026-01-25",
+          "period": "4",
+          "status": "Present"
+        },
+        {
+          "date": "2026-01-25",
+          "period": "7",
+          "status": "Present"
+        }
+      ],
+      "fp": [
+        {
+          "date": "2026-01-25",
+          "period": "5",
+          "status": "Present"
+        }
+      ],
+      "daa": [
+        {
+          "date": "2026-02-09",
+          "period": "1",
+          "status": "Present"
+        }
+      ]
+    },
+    "21CSE188": {
+      "ds": [
+        {
+          "date": "2026-01-25",
+          "period": "1",
+          "status": "Absent"
+        },
+        {
+          "date": "2026-01-25",
+          "period": "4",
+          "status": "Absent"
+        },
+        {
+          "date": "2026-01-25",
+          "period": "7",
+          "status": "Absent"
+        }
+      ],
+      "fp": [
+        {
+          "date": "2026-01-25",
+          "period": "5",
+          "status": "Absent"
+        }
+      ],
+      "daa": [
+        {
+          "date": "2026-02-09",
+          "period": "1",
+          "status": "Present"
+        }
+      ]
+    },
+    "21CSE189": {
+      "ds": [
+        {
+          "date": "2026-01-25",
+          "period": "1",
+          "status": "Present"
+        },
+        {
+          "date": "2026-01-25",
+          "period": "4",
+          "status": "Present"
+        },
+        {
+          "date": "2026-01-25",
+          "period": "7",
+          "status": "Present"
+        }
+      ],
+      "fp": [
+        {
+          "date": "2026-01-25",
+          "period": "5",
+          "status": "Present"
+        }
+      ],
+      "daa": [
+        {
+          "date": "2026-02-09",
+          "period": "1",
+          "status": "Present"
+        }
+      ]
+    },
+    "21CSE190": {
+      "ds": [
+        {
+          "date": "2026-01-25",
+          "period": "1",
+          "status": "Absent"
+        },
+        {
+          "date": "2026-01-25",
+          "period": "4",
+          "status": "Absent"
+        },
+        {
+          "date": "2026-01-25",
+          "period": "7",
+          "status": "Absent"
+        }
+      ],
+      "fp": [
+        {
+          "date": "2026-01-25",
+          "period": "5",
+          "status": "Present"
+        }
+      ],
+      "daa": [
+        {
+          "date": "2026-02-09",
+          "period": "1",
+          "status": "Present"
+        }
+      ]
+    },
+    "21CSE191": {
+      "ds": [
+        {
+          "date": "2026-01-25",
+          "period": "1",
+          "status": "Present"
+        },
+        {
+          "date": "2026-01-25",
+          "period": "4",
+          "status": "Present"
+        },
+        {
+          "date": "2026-01-25",
+          "period": "7",
+          "status": "Present"
+        }
+      ],
+      "fp": [
+        {
+          "date": "2026-01-25",
+          "period": "5",
+          "status": "Present"
+        }
+      ],
+      "daa": [
+        {
+          "date": "2026-02-09",
+          "period": "1",
+          "status": "Present"
+        }
+      ]
+    },
+    "21CSE192": {
+      "ds": [
+        {
+          "date": "2026-01-25",
+          "period": "1",
+          "status": "Present"
+        },
+        {
+          "date": "2026-01-25",
+          "period": "4",
+          "status": "Present"
+        },
+        {
+          "date": "2026-01-25",
+          "period": "7",
+          "status": "Present"
+        }
+      ],
+      "fp": [
+        {
+          "date": "2026-01-25",
+          "period": "5",
+          "status": "Present"
+        }
+      ],
+      "daa": [
+        {
+          "date": "2026-02-09",
+          "period": "1",
+          "status": "Present"
+        }
+      ]
+    },
+    "21CSE193": {
+      "ds": [
+        {
+          "date": "2026-01-25",
+          "period": "1",
+          "status": "Present"
+        },
+        {
+          "date": "2026-01-25",
+          "period": "4",
+          "status": "Present"
+        },
+        {
+          "date": "2026-01-25",
+          "period": "7",
+          "status": "Present"
+        }
+      ],
+      "fp": [
+        {
+          "date": "2026-01-25",
+          "period": "5",
+          "status": "Present"
+        }
+      ],
+      "daa": [
+        {
+          "date": "2026-02-09",
+          "period": "1",
+          "status": "Present"
+        }
+      ]
+    },
+    "21CSE194": {
+      "ds": [
+        {
+          "date": "2026-01-25",
+          "period": "1",
+          "status": "Present"
+        },
+        {
+          "date": "2026-01-25",
+          "period": "4",
+          "status": "Present"
+        },
+        {
+          "date": "2026-01-25",
+          "period": "7",
+          "status": "Present"
+        }
+      ],
+      "fp": [
+        {
+          "date": "2026-01-25",
+          "period": "5",
+          "status": "Present"
+        }
+      ],
+      "daa": [
+        {
+          "date": "2026-02-09",
+          "period": "1",
+          "status": "Present"
+        }
+      ]
+    },
+    "21CSE195": {
+      "ds": [
+        {
+          "date": "2026-01-25",
+          "period": "1",
+          "status": "Present"
+        },
+        {
+          "date": "2026-01-25",
+          "period": "4",
+          "status": "Present"
+        },
+        {
+          "date": "2026-01-25",
+          "period": "7",
+          "status": "Present"
+        }
+      ],
+      "fp": [
+        {
+          "date": "2026-01-25",
+          "period": "5",
+          "status": "Absent"
+        }
+      ],
+      "daa": [
+        {
+          "date": "2026-02-09",
+          "period": "1",
+          "status": "Present"
+        }
+      ]
+    },
+    "21CSE196": {
+      "ds": [
+        {
+          "date": "2026-01-25",
+          "period": "1",
+          "status": "Present"
+        },
+        {
+          "date": "2026-01-25",
+          "period": "4",
+          "status": "Present"
+        },
+        {
+          "date": "2026-01-25",
+          "period": "7",
+          "status": "Present"
+        }
+      ],
+      "fp": [
+        {
+          "date": "2026-01-25",
+          "period": "5",
+          "status": "Present"
+        }
+      ],
+      "daa": [
+        {
+          "date": "2026-02-09",
+          "period": "1",
+          "status": "Present"
+        }
+      ]
+    },
+    "21CSE197": {
+      "ds": [
+        {
+          "date": "2026-01-25",
+          "period": "1",
+          "status": "Present"
+        },
+        {
+          "date": "2026-01-25",
+          "period": "4",
+          "status": "Present"
+        },
+        {
+          "date": "2026-01-25",
+          "period": "7",
+          "status": "Present"
+        }
+      ],
+      "fp": [
+        {
+          "date": "2026-01-25",
+          "period": "5",
+          "status": "Present"
+        }
+      ],
+      "daa": [
+        {
+          "date": "2026-02-09",
+          "period": "1",
+          "status": "Present"
+        }
+      ]
+    },
+    "21CSE198": {
+      "ds": [
+        {
+          "date": "2026-01-25",
+          "period": "1",
+          "status": "Present"
+        },
+        {
+          "date": "2026-01-25",
+          "period": "4",
+          "status": "Present"
+        },
+        {
+          "date": "2026-01-25",
+          "period": "7",
+          "status": "Present"
+        }
+      ],
+      "fp": [
+        {
+          "date": "2026-01-25",
+          "period": "5",
+          "status": "Present"
+        }
+      ],
+      "daa": [
+        {
+          "date": "2026-02-09",
+          "period": "1",
+          "status": "Present"
+        }
+      ]
+    },
+    "21CSE199": {
+      "ds": [
+        {
+          "date": "2026-01-25",
+          "period": "1",
+          "status": "Present"
+        },
+        {
+          "date": "2026-01-25",
+          "period": "4",
+          "status": "Present"
+        },
+        {
+          "date": "2026-01-25",
+          "period": "7",
+          "status": "Present"
+        }
+      ],
+      "fp": [
+        {
+          "date": "2026-01-25",
+          "period": "5",
+          "status": "Present"
+        }
+      ],
+      "daa": [
+        {
+          "date": "2026-02-09",
+          "period": "1",
+          "status": "Present"
+        }
+      ]
+    },
+    "21CSE200": {
+      "ds": [
+        {
+          "date": "2026-01-25",
+          "period": "1",
+          "status": "Absent"
+        },
+        {
+          "date": "2026-01-25",
+          "period": "4",
+          "status": "Absent"
+        },
+        {
+          "date": "2026-01-25",
+          "period": "7",
+          "status": "Absent"
+        }
+      ],
+      "fp": [
+        {
+          "date": "2026-01-25",
+          "period": "5",
+          "status": "Present"
+        }
+      ],
+      "daa": [
+        {
+          "date": "2026-02-09",
+          "period": "1",
+          "status": "Present"
+        }
+      ]
+    },
+    "21CSE201": {
+      "ds": [
+        {
+          "date": "2026-01-25",
+          "period": "1",
+          "status": "Present"
+        },
+        {
+          "date": "2026-01-25",
+          "period": "4",
+          "status": "Present"
+        },
+        {
+          "date": "2026-01-25",
+          "period": "7",
+          "status": "Present"
+        }
+      ],
+      "fp": [
+        {
+          "date": "2026-01-25",
+          "period": "5",
+          "status": "Present"
+        }
+      ],
+      "daa": [
+        {
+          "date": "2026-02-09",
+          "period": "1",
+          "status": "Absent"
+        }
+      ]
+    },
+    "21CSE202": {
+      "ds": [
+        {
+          "date": "2026-01-25",
+          "period": "1",
+          "status": "Present"
+        },
+        {
+          "date": "2026-01-25",
+          "period": "4",
+          "status": "Present"
+        },
+        {
+          "date": "2026-01-25",
+          "period": "7",
+          "status": "Present"
+        }
+      ],
+      "fp": [
+        {
+          "date": "2026-01-25",
+          "period": "5",
+          "status": "Present"
+        }
+      ],
+      "daa": [
+        {
+          "date": "2026-02-09",
+          "period": "1",
+          "status": "Present"
+        }
+      ]
+    },
+    "21CSE203": {
+      "ds": [
+        {
+          "date": "2026-01-25",
+          "period": "1",
+          "status": "Present"
+        },
+        {
+          "date": "2026-01-25",
+          "period": "4",
+          "status": "Present"
+        },
+        {
+          "date": "2026-01-25",
+          "period": "7",
+          "status": "Present"
+        }
+      ],
+      "fp": [
+        {
+          "date": "2026-01-25",
+          "period": "5",
+          "status": "Present"
+        }
+      ],
+      "daa": [
+        {
+          "date": "2026-02-09",
+          "period": "1",
+          "status": "Present"
+        }
+      ]
+    },
+    "21CSE204": {
+      "ds": [
+        {
+          "date": "2026-01-25",
+          "period": "1",
+          "status": "Present"
+        },
+        {
+          "date": "2026-01-25",
+          "period": "4",
+          "status": "Present"
+        },
+        {
+          "date": "2026-01-25",
+          "period": "7",
+          "status": "Present"
+        }
+      ],
+      "fp": [
+        {
+          "date": "2026-01-25",
+          "period": "5",
+          "status": "Present"
+        }
+      ],
+      "daa": [
+        {
+          "date": "2026-02-09",
+          "period": "1",
+          "status": "Present"
+        }
+      ]
+    },
+    "21CSE205": {
+      "ds": [
+        {
+          "date": "2026-01-25",
+          "period": "1",
+          "status": "Present"
+        },
+        {
+          "date": "2026-01-25",
+          "period": "4",
+          "status": "Present"
+        },
+        {
+          "date": "2026-01-25",
+          "period": "7",
+          "status": "Present"
+        }
+      ],
+      "fp": [
+        {
+          "date": "2026-01-25",
+          "period": "5",
+          "status": "Present"
+        }
+      ],
+      "daa": [
+        {
+          "date": "2026-02-09",
+          "period": "1",
+          "status": "Present"
+        }
+      ]
+    },
+    "21CSE206": {
+      "ds": [
+        {
+          "date": "2026-01-25",
+          "period": "1",
+          "status": "Present"
+        },
+        {
+          "date": "2026-01-25",
+          "period": "4",
+          "status": "Present"
+        },
+        {
+          "date": "2026-01-25",
+          "period": "7",
+          "status": "Present"
+        }
+      ],
+      "fp": [
+        {
+          "date": "2026-01-25",
+          "period": "5",
+          "status": "Present"
+        }
+      ],
+      "daa": [
+        {
+          "date": "2026-02-09",
+          "period": "1",
+          "status": "Present"
+        }
+      ]
+    },
+    "21CSE207": {
+      "ds": [
+        {
+          "date": "2026-01-25",
+          "period": "1",
+          "status": "Present"
+        },
+        {
+          "date": "2026-01-25",
+          "period": "4",
+          "status": "Present"
+        },
+        {
+          "date": "2026-01-25",
+          "period": "7",
+          "status": "Present"
+        }
+      ],
+      "fp": [
+        {
+          "date": "2026-01-25",
+          "period": "5",
+          "status": "Present"
+        }
+      ],
+      "daa": [
+        {
+          "date": "2026-02-09",
+          "period": "1",
+          "status": "Present"
+        }
+      ]
+    },
+    "21CSE208": {
+      "ds": [
+        {
+          "date": "2026-01-25",
+          "period": "1",
+          "status": "Present"
+        },
+        {
+          "date": "2026-01-25",
+          "period": "4",
+          "status": "Present"
+        },
+        {
+          "date": "2026-01-25",
+          "period": "7",
+          "status": "Present"
+        }
+      ],
+      "fp": [
+        {
+          "date": "2026-01-25",
+          "period": "5",
+          "status": "Present"
+        }
+      ],
+      "daa": [
+        {
+          "date": "2026-02-09",
+          "period": "1",
+          "status": "Present"
+        }
+      ]
+    },
+    "21CSE209": {
+      "ds": [
+        {
+          "date": "2026-01-25",
+          "period": "1",
+          "status": "Present"
+        },
+        {
+          "date": "2026-01-25",
+          "period": "4",
+          "status": "Present"
+        },
+        {
+          "date": "2026-01-25",
+          "period": "7",
+          "status": "Present"
+        }
+      ],
+      "fp": [
+        {
+          "date": "2026-01-25",
+          "period": "5",
+          "status": "Present"
+        }
+      ],
+      "daa": [
+        {
+          "date": "2026-02-09",
+          "period": "1",
+          "status": "Present"
+        }
+      ]
+    },
+    "21CSE210": {
+      "ds": [
+        {
+          "date": "2026-01-25",
+          "period": "1",
+          "status": "Present"
+        },
+        {
+          "date": "2026-01-25",
+          "period": "4",
+          "status": "Present"
+        },
+        {
+          "date": "2026-01-25",
+          "period": "7",
+          "status": "Present"
+        }
+      ],
+      "fp": [
+        {
+          "date": "2026-01-25",
+          "period": "5",
+          "status": "Present"
+        }
+      ],
+      "daa": [
+        {
+          "date": "2026-02-09",
+          "period": "1",
+          "status": "Present"
+        }
+      ]
+    },
+    "21CSE211": {
+      "ds": [
+        {
+          "date": "2026-01-25",
+          "period": "1",
+          "status": "Present"
+        },
+        {
+          "date": "2026-01-25",
+          "period": "4",
+          "status": "Present"
+        },
+        {
+          "date": "2026-01-25",
+          "period": "7",
+          "status": "Present"
+        }
+      ],
+      "fp": [
+        {
+          "date": "2026-01-25",
+          "period": "5",
+          "status": "Present"
+        }
+      ],
+      "daa": [
+        {
+          "date": "2026-02-09",
+          "period": "1",
+          "status": "Present"
+        }
+      ]
+    },
+    "21CSE212": {
+      "ds": [
+        {
+          "date": "2026-01-25",
+          "period": "1",
+          "status": "Present"
+        },
+        {
+          "date": "2026-01-25",
+          "period": "4",
+          "status": "Present"
+        },
+        {
+          "date": "2026-01-25",
+          "period": "7",
+          "status": "Present"
+        }
+      ],
+      "fp": [
+        {
+          "date": "2026-01-25",
+          "period": "5",
+          "status": "Present"
+        }
+      ],
+      "daa": [
+        {
+          "date": "2026-02-09",
+          "period": "1",
+          "status": "Present"
+        }
+      ]
+    },
+    "21CSE213": {
+      "ds": [
+        {
+          "date": "2026-01-25",
+          "period": "1",
+          "status": "Present"
+        },
+        {
+          "date": "2026-01-25",
+          "period": "4",
+          "status": "Present"
+        },
+        {
+          "date": "2026-01-25",
+          "period": "7",
+          "status": "Present"
+        }
+      ],
+      "fp": [
+        {
+          "date": "2026-01-25",
+          "period": "5",
+          "status": "Present"
+        }
+      ],
+      "daa": [
+        {
+          "date": "2026-02-09",
+          "period": "1",
+          "status": "Present"
+        }
+      ]
+    },
+    "21CSE214": {
+      "ds": [
+        {
+          "date": "2026-01-25",
+          "period": "1",
+          "status": "Present"
+        },
+        {
+          "date": "2026-01-25",
+          "period": "4",
+          "status": "Present"
+        },
+        {
+          "date": "2026-01-25",
+          "period": "7",
+          "status": "Present"
+        }
+      ],
+      "fp": [
+        {
+          "date": "2026-01-25",
+          "period": "5",
+          "status": "Present"
+        }
+      ],
+      "daa": [
+        {
+          "date": "2026-02-09",
+          "period": "1",
+          "status": "Present"
+        }
+      ]
+    },
+    "21CSE215": {
+      "ds": [
+        {
+          "date": "2026-01-25",
+          "period": "1",
+          "status": "Present"
+        },
+        {
+          "date": "2026-01-25",
+          "period": "4",
+          "status": "Present"
+        },
+        {
+          "date": "2026-01-25",
+          "period": "7",
+          "status": "Present"
+        }
+      ],
+      "fp": [
+        {
+          "date": "2026-01-25",
+          "period": "5",
+          "status": "Present"
+        }
+      ],
+      "daa": [
+        {
+          "date": "2026-02-09",
+          "period": "1",
+          "status": "Present"
+        }
+      ]
+    },
+    "21CSE216": {
+      "ds": [
+        {
+          "date": "2026-01-25",
+          "period": "1",
+          "status": "Present"
+        },
+        {
+          "date": "2026-01-25",
+          "period": "4",
+          "status": "Present"
+        },
+        {
+          "date": "2026-01-25",
+          "period": "7",
+          "status": "Present"
+        }
+      ],
+      "fp": [
+        {
+          "date": "2026-01-25",
+          "period": "5",
+          "status": "Present"
+        }
+      ],
+      "daa": [
+        {
+          "date": "2026-02-09",
+          "period": "1",
+          "status": "Present"
+        }
+      ]
+    },
+    "21CSE217": {
+      "ds": [
+        {
+          "date": "2026-01-25",
+          "period": "1",
+          "status": "Present"
+        },
+        {
+          "date": "2026-01-25",
+          "period": "4",
+          "status": "Present"
+        },
+        {
+          "date": "2026-01-25",
+          "period": "7",
+          "status": "Present"
+        }
+      ],
+      "fp": [
+        {
+          "date": "2026-01-25",
+          "period": "5",
+          "status": "Present"
+        }
+      ],
+      "daa": [
+        {
+          "date": "2026-02-09",
+          "period": "1",
+          "status": "Present"
+        }
+      ]
+    },
+    "21CSE218": {
+      "ds": [
+        {
+          "date": "2026-01-25",
+          "period": "1",
+          "status": "Present"
+        },
+        {
+          "date": "2026-01-25",
+          "period": "4",
+          "status": "Present"
+        },
+        {
+          "date": "2026-01-25",
+          "period": "7",
+          "status": "Present"
+        }
+      ],
+      "fp": [
+        {
+          "date": "2026-01-25",
+          "period": "5",
+          "status": "Present"
+        }
+      ],
+      "daa": [
+        {
+          "date": "2026-02-09",
+          "period": "1",
+          "status": "Present"
+        }
+      ]
+    },
+    "21CSE219": {
+      "ds": [
+        {
+          "date": "2026-01-25",
+          "period": "1",
+          "status": "Present"
+        },
+        {
+          "date": "2026-01-25",
+          "period": "4",
+          "status": "Present"
+        },
+        {
+          "date": "2026-01-25",
+          "period": "7",
+          "status": "Present"
+        }
+      ],
+      "fp": [
+        {
+          "date": "2026-01-25",
+          "period": "5",
+          "status": "Present"
+        }
+      ],
+      "daa": [
+        {
+          "date": "2026-02-09",
+          "period": "1",
+          "status": "Present"
+        }
+      ]
+    },
+    "21CSE220": {
+      "ds": [
+        {
+          "date": "2026-01-25",
+          "period": "1",
+          "status": "Present"
+        },
+        {
+          "date": "2026-01-25",
+          "period": "4",
+          "status": "Present"
+        },
+        {
+          "date": "2026-01-25",
+          "period": "7",
+          "status": "Present"
+        }
+      ],
+      "fp": [
+        {
+          "date": "2026-01-25",
+          "period": "5",
+          "status": "Present"
+        }
+      ],
+      "daa": [
+        {
+          "date": "2026-02-09",
+          "period": "1",
+          "status": "Present"
+        }
+      ]
+    },
+    "21CSE221": {
+      "ds": [
+        {
+          "date": "2026-01-25",
+          "period": "1",
+          "status": "Present"
+        },
+        {
+          "date": "2026-01-25",
+          "period": "4",
+          "status": "Present"
+        },
+        {
+          "date": "2026-01-25",
+          "period": "7",
+          "status": "Present"
+        }
+      ],
+      "fp": [
+        {
+          "date": "2026-01-25",
+          "period": "5",
+          "status": "Present"
+        }
+      ],
+      "daa": [
+        {
+          "date": "2026-02-09",
+          "period": "1",
+          "status": "Present"
+        }
+      ]
+    },
+    "21CSE222": {
+      "ds": [
+        {
+          "date": "2026-01-25",
+          "period": "1",
+          "status": "Present"
+        },
+        {
+          "date": "2026-01-25",
+          "period": "4",
+          "status": "Present"
+        },
+        {
+          "date": "2026-01-25",
+          "period": "7",
+          "status": "Present"
+        }
+      ],
+      "fp": [
+        {
+          "date": "2026-01-25",
+          "period": "5",
+          "status": "Present"
+        }
+      ],
+      "daa": [
+        {
+          "date": "2026-02-09",
+          "period": "1",
+          "status": "Present"
+        }
+      ]
+    },
+    "21CSE223": {
+      "ds": [
+        {
+          "date": "2026-01-25",
+          "period": "1",
+          "status": "Present"
+        },
+        {
+          "date": "2026-01-25",
+          "period": "4",
+          "status": "Present"
+        },
+        {
+          "date": "2026-01-25",
+          "period": "7",
+          "status": "Present"
+        }
+      ],
+      "fp": [
+        {
+          "date": "2026-01-25",
+          "period": "5",
+          "status": "Present"
+        }
+      ],
+      "daa": [
+        {
+          "date": "2026-02-09",
+          "period": "1",
+          "status": "Present"
+        }
+      ]
+    },
+    "21CSE224": {
+      "ds": [
+        {
+          "date": "2026-01-25",
+          "period": "1",
+          "status": "Present"
+        },
+        {
+          "date": "2026-01-25",
+          "period": "4",
+          "status": "Present"
+        },
+        {
+          "date": "2026-01-25",
+          "period": "7",
+          "status": "Present"
+        }
+      ],
+      "fp": [
+        {
+          "date": "2026-01-25",
+          "period": "5",
+          "status": "Present"
+        }
+      ],
+      "daa": [
+        {
+          "date": "2026-02-09",
+          "period": "1",
+          "status": "Present"
+        }
+      ]
+    },
+    "21CSE225": {
+      "ds": [
+        {
+          "date": "2026-01-25",
+          "period": "1",
+          "status": "Present"
+        },
+        {
+          "date": "2026-01-25",
+          "period": "4",
+          "status": "Present"
+        },
+        {
+          "date": "2026-01-25",
+          "period": "7",
+          "status": "Present"
+        }
+      ],
+      "fp": [
+        {
+          "date": "2026-01-25",
+          "period": "5",
+          "status": "Present"
+        }
+      ],
+      "daa": [
+        {
+          "date": "2026-02-09",
+          "period": "1",
+          "status": "Present"
+        }
+      ]
+    },
+    "21CSE226": {
+      "ds": [
+        {
+          "date": "2026-01-25",
+          "period": "1",
+          "status": "Present"
+        },
+        {
+          "date": "2026-01-25",
+          "period": "4",
+          "status": "Present"
+        },
+        {
+          "date": "2026-01-25",
+          "period": "7",
+          "status": "Present"
+        }
+      ],
+      "fp": [
+        {
+          "date": "2026-01-25",
+          "period": "5",
+          "status": "Present"
+        }
+      ],
+      "daa": [
+        {
+          "date": "2026-02-09",
+          "period": "1",
+          "status": "Present"
+        }
+      ]
+    },
+    "21CSE227": {
+      "ds": [
+        {
+          "date": "2026-01-25",
+          "period": "1",
+          "status": "Present"
+        },
+        {
+          "date": "2026-01-25",
+          "period": "4",
+          "status": "Present"
+        },
+        {
+          "date": "2026-01-25",
+          "period": "7",
+          "status": "Present"
+        }
+      ],
+      "fp": [
+        {
+          "date": "2026-01-25",
+          "period": "5",
+          "status": "Present"
+        }
+      ],
+      "daa": [
+        {
+          "date": "2026-02-09",
+          "period": "1",
+          "status": "Present"
+        }
+      ]
+    },
+    "21CSE228": {
+      "ds": [
+        {
+          "date": "2026-01-25",
+          "period": "1",
+          "status": "Present"
+        },
+        {
+          "date": "2026-01-25",
+          "period": "4",
+          "status": "Present"
+        },
+        {
+          "date": "2026-01-25",
+          "period": "7",
+          "status": "Present"
+        }
+      ],
+      "fp": [
+        {
+          "date": "2026-01-25",
+          "period": "5",
+          "status": "Present"
+        }
+      ],
+      "daa": [
+        {
+          "date": "2026-02-09",
+          "period": "1",
+          "status": "Present"
+        }
+      ]
+    },
+    "21CSE229": {
+      "ds": [
+        {
+          "date": "2026-01-25",
+          "period": "1",
+          "status": "Present"
+        },
+        {
+          "date": "2026-01-25",
+          "period": "4",
+          "status": "Present"
+        },
+        {
+          "date": "2026-01-25",
+          "period": "7",
+          "status": "Present"
+        }
+      ],
+      "fp": [
+        {
+          "date": "2026-01-25",
+          "period": "5",
+          "status": "Present"
+        }
+      ],
+      "daa": [
+        {
+          "date": "2026-02-09",
+          "period": "1",
+          "status": "Present"
+        }
+      ]
+    },
+    "21CSE230": {
+      "ds": [
+        {
+          "date": "2026-01-25",
+          "period": "1",
+          "status": "Present"
+        },
+        {
+          "date": "2026-01-25",
+          "period": "4",
+          "status": "Present"
+        },
+        {
+          "date": "2026-01-25",
+          "period": "7",
+          "status": "Present"
+        }
+      ],
+      "fp": [
+        {
+          "date": "2026-01-25",
+          "period": "5",
+          "status": "Present"
+        }
+      ],
+      "daa": [
+        {
+          "date": "2026-02-09",
+          "period": "1",
+          "status": "Present"
+        }
+      ]
+    },
+    "21CSE231": {
+      "ds": [
+        {
+          "date": "2026-01-25",
+          "period": "1",
+          "status": "Present"
+        },
+        {
+          "date": "2026-01-25",
+          "period": "4",
+          "status": "Present"
+        },
+        {
+          "date": "2026-01-25",
+          "period": "7",
+          "status": "Present"
+        }
+      ],
+      "fp": [
+        {
+          "date": "2026-01-25",
+          "period": "5",
+          "status": "Present"
+        }
+      ],
+      "daa": [
+        {
+          "date": "2026-02-09",
+          "period": "1",
+          "status": "Present"
+        }
+      ]
+    },
+    "21CSE232": {
+      "ds": [
+        {
+          "date": "2026-01-25",
+          "period": "1",
+          "status": "Present"
+        },
+        {
+          "date": "2026-01-25",
+          "period": "4",
+          "status": "Present"
+        },
+        {
+          "date": "2026-01-25",
+          "period": "7",
+          "status": "Present"
+        }
+      ],
+      "fp": [
+        {
+          "date": "2026-01-25",
+          "period": "5",
+          "status": "Present"
+        }
+      ],
+      "daa": [
+        {
+          "date": "2026-02-09",
+          "period": "1",
+          "status": "Present"
+        }
+      ]
+    },
+    "21CSE233": {
+      "ds": [
+        {
+          "date": "2026-01-25",
+          "period": "1",
+          "status": "Present"
+        },
+        {
+          "date": "2026-01-25",
+          "period": "4",
+          "status": "Present"
+        },
+        {
+          "date": "2026-01-25",
+          "period": "7",
+          "status": "Present"
+        }
+      ],
+      "fp": [
+        {
+          "date": "2026-01-25",
+          "period": "5",
+          "status": "Present"
+        }
+      ],
+      "daa": [
+        {
+          "date": "2026-02-09",
+          "period": "1",
+          "status": "Present"
+        }
+      ]
+    },
+    "21CSE234": {
+      "ds": [
+        {
+          "date": "2026-01-25",
+          "period": "1",
+          "status": "Present"
+        },
+        {
+          "date": "2026-01-25",
+          "period": "4",
+          "status": "Present"
+        },
+        {
+          "date": "2026-01-25",
+          "period": "7",
+          "status": "Present"
+        }
+      ],
+      "fp": [
+        {
+          "date": "2026-01-25",
+          "period": "5",
+          "status": "Present"
+        }
+      ],
+      "daa": [
+        {
+          "date": "2026-02-09",
+          "period": "1",
+          "status": "Present"
+        }
+      ]
+    },
+    "21CSE235": {
+      "ds": [
+        {
+          "date": "2026-01-25",
+          "period": "1",
+          "status": "Present"
+        },
+        {
+          "date": "2026-01-25",
+          "period": "4",
+          "status": "Present"
+        },
+        {
+          "date": "2026-01-25",
+          "period": "7",
+          "status": "Present"
+        }
+      ],
+      "fp": [
+        {
+          "date": "2026-01-25",
+          "period": "5",
+          "status": "Present"
+        }
+      ],
+      "daa": [
+        {
+          "date": "2026-02-09",
+          "period": "1",
+          "status": "Present"
+        }
+      ]
+    },
+    "21CSE236": {
+      "ds": [
+        {
+          "date": "2026-01-25",
+          "period": "1",
+          "status": "Present"
+        },
+        {
+          "date": "2026-01-25",
+          "period": "4",
+          "status": "Present"
+        },
+        {
+          "date": "2026-01-25",
+          "period": "7",
+          "status": "Present"
+        }
+      ],
+      "fp": [
+        {
+          "date": "2026-01-25",
+          "period": "5",
+          "status": "Present"
+        }
+      ],
+      "daa": [
+        {
+          "date": "2026-02-09",
+          "period": "1",
+          "status": "Present"
+        }
+      ]
+    },
+    "21CSE237": {
+      "ds": [
+        {
+          "date": "2026-01-25",
+          "period": "1",
+          "status": "Present"
+        },
+        {
+          "date": "2026-01-25",
+          "period": "4",
+          "status": "Present"
+        },
+        {
+          "date": "2026-01-25",
+          "period": "7",
+          "status": "Present"
+        }
+      ],
+      "fp": [
+        {
+          "date": "2026-01-25",
+          "period": "5",
+          "status": "Present"
+        }
+      ],
+      "daa": [
+        {
+          "date": "2026-02-09",
+          "period": "1",
+          "status": "Present"
+        }
+      ]
+    },
+    "21CSE238": {
+      "ds": [
+        {
+          "date": "2026-01-25",
+          "period": "1",
+          "status": "Present"
+        },
+        {
+          "date": "2026-01-25",
+          "period": "4",
+          "status": "Present"
+        },
+        {
+          "date": "2026-01-25",
+          "period": "7",
+          "status": "Present"
+        }
+      ],
+      "fp": [
+        {
+          "date": "2026-01-25",
+          "period": "5",
+          "status": "Present"
+        }
+      ],
+      "daa": [
+        {
+          "date": "2026-02-09",
+          "period": "1",
+          "status": "Present"
+        }
+      ]
+    },
+    "21CSE239": {
+      "ds": [
+        {
+          "date": "2026-01-25",
+          "period": "1",
+          "status": "Present"
+        },
+        {
+          "date": "2026-01-25",
+          "period": "4",
+          "status": "Present"
+        },
+        {
+          "date": "2026-01-25",
+          "period": "7",
+          "status": "Present"
+        }
+      ],
+      "fp": [
+        {
+          "date": "2026-01-25",
+          "period": "5",
+          "status": "Present"
+        }
+      ],
+      "daa": [
+        {
+          "date": "2026-02-09",
+          "period": "1",
+          "status": "Present"
+        }
+      ]
+    },
+    "21CSE240": {
+      "ds": [
+        {
+          "date": "2026-01-25",
+          "period": "1",
+          "status": "Present"
+        },
+        {
+          "date": "2026-01-25",
+          "period": "4",
+          "status": "Present"
+        },
+        {
+          "date": "2026-01-25",
+          "period": "7",
+          "status": "Present"
+        }
+      ],
+      "fp": [
+        {
+          "date": "2026-01-25",
+          "period": "5",
+          "status": "Present"
+        }
+      ],
+      "daa": [
+        {
+          "date": "2026-02-09",
+          "period": "1",
+          "status": "Present"
+        }
+      ]
+    },
+    "21CSE121": {
+      "ds": [
+        {
+          "date": "2026-01-25",
+          "period": "1",
+          "status": "Absent"
+        },
+        {
+          "date": "2026-01-25",
+          "period": "2",
+          "status": "Absent"
+        },
+        {
+          "date": "2026-01-25",
+          "period": "5",
+          "status": "Absent"
+        },
+        {
+          "date": "2026-01-26",
+          "period": "1",
+          "status": "Absent"
+        }
+      ],
+      "dms": [
+        {
+          "date": "2026-01-25",
+          "period": "1",
+          "status": "Absent"
+        },
+        {
+          "date": "2026-02-15",
+          "period": "1",
+          "status": "Present"
+        }
+      ]
+    },
+    "21CSE122": {
+      "ds": [
+        {
+          "date": "2026-01-25",
+          "period": "1",
+          "status": "Present"
+        },
+        {
+          "date": "2026-01-25",
+          "period": "2",
+          "status": "Present"
+        },
+        {
+          "date": "2026-01-25",
+          "period": "5",
+          "status": "Present"
+        },
+        {
+          "date": "2026-01-26",
+          "period": "1",
+          "status": "Present"
+        }
+      ],
+      "dms": [
+        {
+          "date": "2026-01-25",
+          "period": "1",
+          "status": "Present"
+        },
+        {
+          "date": "2026-02-15",
+          "period": "1",
+          "status": "Present"
+        }
+      ]
+    },
+    "21CSE123": {
+      "ds": [
+        {
+          "date": "2026-01-25",
+          "period": "1",
+          "status": "Present"
+        },
+        {
+          "date": "2026-01-25",
+          "period": "2",
+          "status": "Present"
+        },
+        {
+          "date": "2026-01-25",
+          "period": "5",
+          "status": "Present"
+        },
+        {
+          "date": "2026-01-26",
+          "period": "1",
+          "status": "Absent"
+        }
+      ],
+      "dms": [
+        {
+          "date": "2026-01-25",
+          "period": "1",
+          "status": "Absent"
+        },
+        {
+          "date": "2026-02-15",
+          "period": "1",
+          "status": "Absent"
+        }
+      ]
+    },
+    "21CSE124": {
+      "ds": [
+        {
+          "date": "2026-01-25",
+          "period": "1",
+          "status": "Absent"
+        },
+        {
+          "date": "2026-01-25",
+          "period": "2",
+          "status": "Absent"
+        },
+        {
+          "date": "2026-01-25",
+          "period": "5",
+          "status": "Absent"
+        },
+        {
+          "date": "2026-01-26",
+          "period": "1",
+          "status": "Present"
+        }
+      ],
+      "dms": [
+        {
+          "date": "2026-01-25",
+          "period": "1",
+          "status": "Present"
+        },
+        {
+          "date": "2026-02-15",
+          "period": "1",
+          "status": "Present"
+        }
+      ]
+    },
+    "21CSE125": {
+      "ds": [
+        {
+          "date": "2026-01-25",
+          "period": "1",
+          "status": "Present"
+        },
+        {
+          "date": "2026-01-25",
+          "period": "2",
+          "status": "Present"
+        },
+        {
+          "date": "2026-01-25",
+          "period": "5",
+          "status": "Present"
+        },
+        {
+          "date": "2026-01-26",
+          "period": "1",
+          "status": "Present"
+        }
+      ],
+      "dms": [
+        {
+          "date": "2026-01-25",
+          "period": "1",
+          "status": "Present"
+        },
+        {
+          "date": "2026-02-15",
+          "period": "1",
+          "status": "Present"
+        }
+      ]
+    },
+    "21CSE126": {
+      "ds": [
+        {
+          "date": "2026-01-25",
+          "period": "1",
+          "status": "Present"
+        },
+        {
+          "date": "2026-01-25",
+          "period": "2",
+          "status": "Present"
+        },
+        {
+          "date": "2026-01-25",
+          "period": "5",
+          "status": "Present"
+        },
+        {
+          "date": "2026-01-26",
+          "period": "1",
+          "status": "Present"
+        }
+      ],
+      "dms": [
+        {
+          "date": "2026-01-25",
+          "period": "1",
+          "status": "Present"
+        },
+        {
+          "date": "2026-02-15",
+          "period": "1",
+          "status": "Present"
+        }
+      ]
+    },
+    "21CSE127": {
+      "ds": [
+        {
+          "date": "2026-01-25",
+          "period": "1",
+          "status": "Present"
+        },
+        {
+          "date": "2026-01-25",
+          "period": "2",
+          "status": "Present"
+        },
+        {
+          "date": "2026-01-25",
+          "period": "5",
+          "status": "Present"
+        },
+        {
+          "date": "2026-01-26",
+          "period": "1",
+          "status": "Present"
+        }
+      ],
+      "dms": [
+        {
+          "date": "2026-01-25",
+          "period": "1",
+          "status": "Present"
+        },
+        {
+          "date": "2026-02-15",
+          "period": "1",
+          "status": "Present"
+        }
+      ]
+    },
+    "21CSE128": {
+      "ds": [
+        {
+          "date": "2026-01-25",
+          "period": "1",
+          "status": "Absent"
+        },
+        {
+          "date": "2026-01-25",
+          "period": "2",
+          "status": "Absent"
+        },
+        {
+          "date": "2026-01-25",
+          "period": "5",
+          "status": "Absent"
+        },
+        {
+          "date": "2026-01-26",
+          "period": "1",
+          "status": "Absent"
+        }
+      ],
+      "dms": [
+        {
+          "date": "2026-01-25",
+          "period": "1",
+          "status": "Absent"
+        },
+        {
+          "date": "2026-02-15",
+          "period": "1",
+          "status": "Absent"
+        }
+      ]
+    },
+    "21CSE129": {
+      "ds": [
+        {
+          "date": "2026-01-25",
+          "period": "1",
+          "status": "Present"
+        },
+        {
+          "date": "2026-01-25",
+          "period": "2",
+          "status": "Present"
+        },
+        {
+          "date": "2026-01-25",
+          "period": "5",
+          "status": "Present"
+        },
+        {
+          "date": "2026-01-26",
+          "period": "1",
+          "status": "Present"
+        }
+      ],
+      "dms": [
+        {
+          "date": "2026-01-25",
+          "period": "1",
+          "status": "Absent"
+        },
+        {
+          "date": "2026-02-15",
+          "period": "1",
+          "status": "Present"
+        }
+      ]
+    },
+    "21CSE130": {
+      "ds": [
+        {
+          "date": "2026-01-25",
+          "period": "1",
+          "status": "Present"
+        },
+        {
+          "date": "2026-01-25",
+          "period": "2",
+          "status": "Present"
+        },
+        {
+          "date": "2026-01-25",
+          "period": "5",
+          "status": "Present"
+        },
+        {
+          "date": "2026-01-26",
+          "period": "1",
+          "status": "Present"
+        }
+      ],
+      "dms": [
+        {
+          "date": "2026-01-25",
+          "period": "1",
+          "status": "Present"
+        },
+        {
+          "date": "2026-02-15",
+          "period": "1",
+          "status": "Present"
+        }
+      ]
+    },
+    "21CSE131": {
+      "ds": [
+        {
+          "date": "2026-01-25",
+          "period": "1",
+          "status": "Present"
+        },
+        {
+          "date": "2026-01-25",
+          "period": "2",
+          "status": "Present"
+        },
+        {
+          "date": "2026-01-25",
+          "period": "5",
+          "status": "Present"
+        },
+        {
+          "date": "2026-01-26",
+          "period": "1",
+          "status": "Present"
+        }
+      ],
+      "dms": [
+        {
+          "date": "2026-01-25",
+          "period": "1",
+          "status": "Present"
+        },
+        {
+          "date": "2026-02-15",
+          "period": "1",
+          "status": "Present"
+        }
+      ]
+    },
+    "21CSE132": {
+      "ds": [
+        {
+          "date": "2026-01-25",
+          "period": "1",
+          "status": "Present"
+        },
+        {
+          "date": "2026-01-25",
+          "period": "2",
+          "status": "Present"
+        },
+        {
+          "date": "2026-01-25",
+          "period": "5",
+          "status": "Present"
+        },
+        {
+          "date": "2026-01-26",
+          "period": "1",
+          "status": "Present"
+        }
+      ],
+      "dms": [
+        {
+          "date": "2026-01-25",
+          "period": "1",
+          "status": "Present"
+        },
+        {
+          "date": "2026-02-15",
+          "period": "1",
+          "status": "Present"
+        }
+      ]
+    },
+    "21CSE133": {
+      "ds": [
+        {
+          "date": "2026-01-25",
+          "period": "1",
+          "status": "Present"
+        },
+        {
+          "date": "2026-01-25",
+          "period": "2",
+          "status": "Present"
+        },
+        {
+          "date": "2026-01-25",
+          "period": "5",
+          "status": "Present"
+        },
+        {
+          "date": "2026-01-26",
+          "period": "1",
+          "status": "Present"
+        }
+      ],
+      "dms": [
+        {
+          "date": "2026-01-25",
+          "period": "1",
+          "status": "Present"
+        },
+        {
+          "date": "2026-02-15",
+          "period": "1",
+          "status": "Present"
+        }
+      ]
+    },
+    "21CSE134": {
+      "ds": [
+        {
+          "date": "2026-01-25",
+          "period": "1",
+          "status": "Present"
+        },
+        {
+          "date": "2026-01-25",
+          "period": "2",
+          "status": "Present"
+        },
+        {
+          "date": "2026-01-25",
+          "period": "5",
+          "status": "Present"
+        },
+        {
+          "date": "2026-01-26",
+          "period": "1",
+          "status": "Present"
+        }
+      ],
+      "dms": [
+        {
+          "date": "2026-01-25",
+          "period": "1",
+          "status": "Present"
+        },
+        {
+          "date": "2026-02-15",
+          "period": "1",
+          "status": "Present"
+        }
+      ]
+    },
+    "21CSE135": {
+      "ds": [
+        {
+          "date": "2026-01-25",
+          "period": "1",
+          "status": "Absent"
+        },
+        {
+          "date": "2026-01-25",
+          "period": "2",
+          "status": "Absent"
+        },
+        {
+          "date": "2026-01-25",
+          "period": "5",
+          "status": "Absent"
+        },
+        {
+          "date": "2026-01-26",
+          "period": "1",
+          "status": "Present"
+        }
+      ],
+      "dms": [
+        {
+          "date": "2026-01-25",
+          "period": "1",
+          "status": "Present"
+        },
+        {
+          "date": "2026-02-15",
+          "period": "1",
+          "status": "Present"
+        }
+      ]
+    },
+    "21CSE136": {
+      "ds": [
+        {
+          "date": "2026-01-25",
+          "period": "1",
+          "status": "Present"
+        },
+        {
+          "date": "2026-01-25",
+          "period": "2",
+          "status": "Present"
+        },
+        {
+          "date": "2026-01-25",
+          "period": "5",
+          "status": "Present"
+        },
+        {
+          "date": "2026-01-26",
+          "period": "1",
+          "status": "Absent"
+        }
+      ],
+      "dms": [
+        {
+          "date": "2026-01-25",
+          "period": "1",
+          "status": "Present"
+        },
+        {
+          "date": "2026-02-15",
+          "period": "1",
+          "status": "Present"
+        }
+      ]
+    },
+    "21CSE137": {
+      "ds": [
+        {
+          "date": "2026-01-25",
+          "period": "1",
+          "status": "Present"
+        },
+        {
+          "date": "2026-01-25",
+          "period": "2",
+          "status": "Present"
+        },
+        {
+          "date": "2026-01-25",
+          "period": "5",
+          "status": "Present"
+        },
+        {
+          "date": "2026-01-26",
+          "period": "1",
+          "status": "Present"
+        }
+      ],
+      "dms": [
+        {
+          "date": "2026-01-25",
+          "period": "1",
+          "status": "Present"
+        },
+        {
+          "date": "2026-02-15",
+          "period": "1",
+          "status": "Present"
+        }
+      ]
+    },
+    "21CSE138": {
+      "ds": [
+        {
+          "date": "2026-01-25",
+          "period": "1",
+          "status": "Present"
+        },
+        {
+          "date": "2026-01-25",
+          "period": "2",
+          "status": "Present"
+        },
+        {
+          "date": "2026-01-25",
+          "period": "5",
+          "status": "Present"
+        },
+        {
+          "date": "2026-01-26",
+          "period": "1",
+          "status": "Present"
+        }
+      ],
+      "dms": [
+        {
+          "date": "2026-01-25",
+          "period": "1",
+          "status": "Present"
+        },
+        {
+          "date": "2026-02-15",
+          "period": "1",
+          "status": "Present"
+        }
+      ]
+    },
+    "21CSE139": {
+      "ds": [
+        {
+          "date": "2026-01-25",
+          "period": "1",
+          "status": "Present"
+        },
+        {
+          "date": "2026-01-25",
+          "period": "2",
+          "status": "Present"
+        },
+        {
+          "date": "2026-01-25",
+          "period": "5",
+          "status": "Present"
+        },
+        {
+          "date": "2026-01-26",
+          "period": "1",
+          "status": "Present"
+        }
+      ],
+      "dms": [
+        {
+          "date": "2026-01-25",
+          "period": "1",
+          "status": "Present"
+        },
+        {
+          "date": "2026-02-15",
+          "period": "1",
+          "status": "Present"
+        }
+      ]
+    },
+    "21CSE140": {
+      "ds": [
+        {
+          "date": "2026-01-25",
+          "period": "1",
+          "status": "Present"
+        },
+        {
+          "date": "2026-01-25",
+          "period": "2",
+          "status": "Present"
+        },
+        {
+          "date": "2026-01-25",
+          "period": "5",
+          "status": "Present"
+        },
+        {
+          "date": "2026-01-26",
+          "period": "1",
+          "status": "Present"
+        }
+      ],
+      "dms": [
+        {
+          "date": "2026-01-25",
+          "period": "1",
+          "status": "Present"
+        },
+        {
+          "date": "2026-02-15",
+          "period": "1",
+          "status": "Present"
+        }
+      ]
+    },
+    "21CSE141": {
+      "ds": [
+        {
+          "date": "2026-01-25",
+          "period": "1",
+          "status": "Present"
+        },
+        {
+          "date": "2026-01-25",
+          "period": "2",
+          "status": "Present"
+        },
+        {
+          "date": "2026-01-25",
+          "period": "5",
+          "status": "Present"
+        },
+        {
+          "date": "2026-01-26",
+          "period": "1",
+          "status": "Present"
+        }
+      ],
+      "dms": [
+        {
+          "date": "2026-01-25",
+          "period": "1",
+          "status": "Present"
+        },
+        {
+          "date": "2026-02-15",
+          "period": "1",
+          "status": "Present"
+        }
+      ]
+    },
+    "21CSE142": {
+      "ds": [
+        {
+          "date": "2026-01-25",
+          "period": "1",
+          "status": "Present"
+        },
+        {
+          "date": "2026-01-25",
+          "period": "2",
+          "status": "Present"
+        },
+        {
+          "date": "2026-01-25",
+          "period": "5",
+          "status": "Present"
+        },
+        {
+          "date": "2026-01-26",
+          "period": "1",
+          "status": "Present"
+        }
+      ],
+      "dms": [
+        {
+          "date": "2026-01-25",
+          "period": "1",
+          "status": "Present"
+        },
+        {
+          "date": "2026-02-15",
+          "period": "1",
+          "status": "Present"
+        }
+      ]
+    },
+    "21CSE143": {
+      "ds": [
+        {
+          "date": "2026-01-25",
+          "period": "1",
+          "status": "Present"
+        },
+        {
+          "date": "2026-01-25",
+          "period": "2",
+          "status": "Present"
+        },
+        {
+          "date": "2026-01-25",
+          "period": "5",
+          "status": "Present"
+        },
+        {
+          "date": "2026-01-26",
+          "period": "1",
+          "status": "Present"
+        }
+      ],
+      "dms": [
+        {
+          "date": "2026-01-25",
+          "period": "1",
+          "status": "Present"
+        },
+        {
+          "date": "2026-02-15",
+          "period": "1",
+          "status": "Present"
+        }
+      ]
+    },
+    "21CSE144": {
+      "ds": [
+        {
+          "date": "2026-01-25",
+          "period": "1",
+          "status": "Present"
+        },
+        {
+          "date": "2026-01-25",
+          "period": "2",
+          "status": "Present"
+        },
+        {
+          "date": "2026-01-25",
+          "period": "5",
+          "status": "Present"
+        },
+        {
+          "date": "2026-01-26",
+          "period": "1",
+          "status": "Present"
+        }
+      ],
+      "dms": [
+        {
+          "date": "2026-01-25",
+          "period": "1",
+          "status": "Present"
+        },
+        {
+          "date": "2026-02-15",
+          "period": "1",
+          "status": "Present"
+        }
+      ]
+    },
+    "21CSE145": {
+      "ds": [
+        {
+          "date": "2026-01-25",
+          "period": "1",
+          "status": "Present"
+        },
+        {
+          "date": "2026-01-25",
+          "period": "2",
+          "status": "Present"
+        },
+        {
+          "date": "2026-01-25",
+          "period": "5",
+          "status": "Present"
+        },
+        {
+          "date": "2026-01-26",
+          "period": "1",
+          "status": "Present"
+        }
+      ],
+      "dms": [
+        {
+          "date": "2026-01-25",
+          "period": "1",
+          "status": "Present"
+        },
+        {
+          "date": "2026-02-15",
+          "period": "1",
+          "status": "Present"
+        }
+      ]
+    },
+    "21CSE146": {
+      "ds": [
+        {
+          "date": "2026-01-25",
+          "period": "1",
+          "status": "Present"
+        },
+        {
+          "date": "2026-01-25",
+          "period": "2",
+          "status": "Present"
+        },
+        {
+          "date": "2026-01-25",
+          "period": "5",
+          "status": "Present"
+        },
+        {
+          "date": "2026-01-26",
+          "period": "1",
+          "status": "Present"
+        }
+      ],
+      "dms": [
+        {
+          "date": "2026-01-25",
+          "period": "1",
+          "status": "Present"
+        },
+        {
+          "date": "2026-02-15",
+          "period": "1",
+          "status": "Present"
+        }
+      ]
+    },
+    "21CSE147": {
+      "ds": [
+        {
+          "date": "2026-01-25",
+          "period": "1",
+          "status": "Present"
+        },
+        {
+          "date": "2026-01-25",
+          "period": "2",
+          "status": "Present"
+        },
+        {
+          "date": "2026-01-25",
+          "period": "5",
+          "status": "Present"
+        },
+        {
+          "date": "2026-01-26",
+          "period": "1",
+          "status": "Present"
+        }
+      ],
+      "dms": [
+        {
+          "date": "2026-01-25",
+          "period": "1",
+          "status": "Present"
+        },
+        {
+          "date": "2026-02-15",
+          "period": "1",
+          "status": "Present"
+        }
+      ]
+    },
+    "21CSE148": {
+      "ds": [
+        {
+          "date": "2026-01-25",
+          "period": "1",
+          "status": "Present"
+        },
+        {
+          "date": "2026-01-25",
+          "period": "2",
+          "status": "Present"
+        },
+        {
+          "date": "2026-01-25",
+          "period": "5",
+          "status": "Present"
+        },
+        {
+          "date": "2026-01-26",
+          "period": "1",
+          "status": "Present"
+        }
+      ],
+      "dms": [
+        {
+          "date": "2026-01-25",
+          "period": "1",
+          "status": "Present"
+        },
+        {
+          "date": "2026-02-15",
+          "period": "1",
+          "status": "Present"
+        }
+      ]
+    },
+    "21CSE149": {
+      "ds": [
+        {
+          "date": "2026-01-25",
+          "period": "1",
+          "status": "Present"
+        },
+        {
+          "date": "2026-01-25",
+          "period": "2",
+          "status": "Present"
+        },
+        {
+          "date": "2026-01-25",
+          "period": "5",
+          "status": "Present"
+        },
+        {
+          "date": "2026-01-26",
+          "period": "1",
+          "status": "Present"
+        }
+      ],
+      "dms": [
+        {
+          "date": "2026-01-25",
+          "period": "1",
+          "status": "Present"
+        },
+        {
+          "date": "2026-02-15",
+          "period": "1",
+          "status": "Present"
+        }
+      ]
+    },
+    "21CSE150": {
+      "ds": [
+        {
+          "date": "2026-01-25",
+          "period": "1",
+          "status": "Present"
+        },
+        {
+          "date": "2026-01-25",
+          "period": "2",
+          "status": "Present"
+        },
+        {
+          "date": "2026-01-25",
+          "period": "5",
+          "status": "Present"
+        },
+        {
+          "date": "2026-01-26",
+          "period": "1",
+          "status": "Present"
+        }
+      ],
+      "dms": [
+        {
+          "date": "2026-01-25",
+          "period": "1",
+          "status": "Present"
+        },
+        {
+          "date": "2026-02-15",
+          "period": "1",
+          "status": "Present"
+        }
+      ]
+    },
+    "21CSE151": {
+      "ds": [
+        {
+          "date": "2026-01-25",
+          "period": "1",
+          "status": "Present"
+        },
+        {
+          "date": "2026-01-25",
+          "period": "2",
+          "status": "Present"
+        },
+        {
+          "date": "2026-01-25",
+          "period": "5",
+          "status": "Present"
+        },
+        {
+          "date": "2026-01-26",
+          "period": "1",
+          "status": "Present"
+        }
+      ],
+      "dms": [
+        {
+          "date": "2026-01-25",
+          "period": "1",
+          "status": "Present"
+        },
+        {
+          "date": "2026-02-15",
+          "period": "1",
+          "status": "Present"
+        }
+      ]
+    },
+    "21CSE152": {
+      "ds": [
+        {
+          "date": "2026-01-25",
+          "period": "1",
+          "status": "Present"
+        },
+        {
+          "date": "2026-01-25",
+          "period": "2",
+          "status": "Present"
+        },
+        {
+          "date": "2026-01-25",
+          "period": "5",
+          "status": "Present"
+        },
+        {
+          "date": "2026-01-26",
+          "period": "1",
+          "status": "Present"
+        }
+      ],
+      "dms": [
+        {
+          "date": "2026-01-25",
+          "period": "1",
+          "status": "Present"
+        },
+        {
+          "date": "2026-02-15",
+          "period": "1",
+          "status": "Present"
+        }
+      ]
+    },
+    "21CSE153": {
+      "ds": [
+        {
+          "date": "2026-01-25",
+          "period": "1",
+          "status": "Present"
+        },
+        {
+          "date": "2026-01-25",
+          "period": "2",
+          "status": "Present"
+        },
+        {
+          "date": "2026-01-25",
+          "period": "5",
+          "status": "Present"
+        },
+        {
+          "date": "2026-01-26",
+          "period": "1",
+          "status": "Present"
+        }
+      ],
+      "dms": [
+        {
+          "date": "2026-01-25",
+          "period": "1",
+          "status": "Present"
+        },
+        {
+          "date": "2026-02-15",
+          "period": "1",
+          "status": "Present"
+        }
+      ]
+    },
+    "21CSE154": {
+      "ds": [
+        {
+          "date": "2026-01-25",
+          "period": "1",
+          "status": "Present"
+        },
+        {
+          "date": "2026-01-25",
+          "period": "2",
+          "status": "Present"
+        },
+        {
+          "date": "2026-01-25",
+          "period": "5",
+          "status": "Present"
+        },
+        {
+          "date": "2026-01-26",
+          "period": "1",
+          "status": "Present"
+        }
+      ],
+      "dms": [
+        {
+          "date": "2026-01-25",
+          "period": "1",
+          "status": "Present"
+        },
+        {
+          "date": "2026-02-15",
+          "period": "1",
+          "status": "Present"
+        }
+      ]
+    },
+    "21CSE155": {
+      "ds": [
+        {
+          "date": "2026-01-25",
+          "period": "1",
+          "status": "Present"
+        },
+        {
+          "date": "2026-01-25",
+          "period": "2",
+          "status": "Present"
+        },
+        {
+          "date": "2026-01-25",
+          "period": "5",
+          "status": "Present"
+        },
+        {
+          "date": "2026-01-26",
+          "period": "1",
+          "status": "Present"
+        }
+      ],
+      "dms": [
+        {
+          "date": "2026-01-25",
+          "period": "1",
+          "status": "Present"
+        },
+        {
+          "date": "2026-02-15",
+          "period": "1",
+          "status": "Present"
+        }
+      ]
+    },
+    "21CSE156": {
+      "ds": [
+        {
+          "date": "2026-01-25",
+          "period": "1",
+          "status": "Present"
+        },
+        {
+          "date": "2026-01-25",
+          "period": "2",
+          "status": "Present"
+        },
+        {
+          "date": "2026-01-25",
+          "period": "5",
+          "status": "Present"
+        },
+        {
+          "date": "2026-01-26",
+          "period": "1",
+          "status": "Present"
+        }
+      ],
+      "dms": [
+        {
+          "date": "2026-01-25",
+          "period": "1",
+          "status": "Present"
+        },
+        {
+          "date": "2026-02-15",
+          "period": "1",
+          "status": "Present"
+        }
+      ]
+    },
+    "21CSE157": {
+      "ds": [
+        {
+          "date": "2026-01-25",
+          "period": "1",
+          "status": "Present"
+        },
+        {
+          "date": "2026-01-25",
+          "period": "2",
+          "status": "Present"
+        },
+        {
+          "date": "2026-01-25",
+          "period": "5",
+          "status": "Present"
+        },
+        {
+          "date": "2026-01-26",
+          "period": "1",
+          "status": "Present"
+        }
+      ],
+      "dms": [
+        {
+          "date": "2026-01-25",
+          "period": "1",
+          "status": "Present"
+        },
+        {
+          "date": "2026-02-15",
+          "period": "1",
+          "status": "Present"
+        }
+      ]
+    },
+    "21CSE158": {
+      "ds": [
+        {
+          "date": "2026-01-25",
+          "period": "1",
+          "status": "Present"
+        },
+        {
+          "date": "2026-01-25",
+          "period": "2",
+          "status": "Present"
+        },
+        {
+          "date": "2026-01-25",
+          "period": "5",
+          "status": "Present"
+        },
+        {
+          "date": "2026-01-26",
+          "period": "1",
+          "status": "Present"
+        }
+      ],
+      "dms": [
+        {
+          "date": "2026-01-25",
+          "period": "1",
+          "status": "Present"
+        },
+        {
+          "date": "2026-02-15",
+          "period": "1",
+          "status": "Present"
+        }
+      ]
+    },
+    "21CSE159": {
+      "ds": [
+        {
+          "date": "2026-01-25",
+          "period": "1",
+          "status": "Present"
+        },
+        {
+          "date": "2026-01-25",
+          "period": "2",
+          "status": "Present"
+        },
+        {
+          "date": "2026-01-25",
+          "period": "5",
+          "status": "Present"
+        },
+        {
+          "date": "2026-01-26",
+          "period": "1",
+          "status": "Present"
+        }
+      ],
+      "dms": [
+        {
+          "date": "2026-01-25",
+          "period": "1",
+          "status": "Present"
+        },
+        {
+          "date": "2026-02-15",
+          "period": "1",
+          "status": "Present"
+        }
+      ]
+    },
+    "21CSE160": {
+      "ds": [
+        {
+          "date": "2026-01-25",
+          "period": "1",
+          "status": "Present"
+        },
+        {
+          "date": "2026-01-25",
+          "period": "2",
+          "status": "Present"
+        },
+        {
+          "date": "2026-01-25",
+          "period": "5",
+          "status": "Present"
+        },
+        {
+          "date": "2026-01-26",
+          "period": "1",
+          "status": "Present"
+        }
+      ],
+      "dms": [
+        {
+          "date": "2026-01-25",
+          "period": "1",
+          "status": "Present"
+        },
+        {
+          "date": "2026-02-15",
+          "period": "1",
+          "status": "Present"
+        }
+      ]
+    },
+    "21CSE161": {
+      "ds": [
+        {
+          "date": "2026-01-25",
+          "period": "1",
+          "status": "Present"
+        },
+        {
+          "date": "2026-01-25",
+          "period": "2",
+          "status": "Present"
+        },
+        {
+          "date": "2026-01-25",
+          "period": "5",
+          "status": "Present"
+        },
+        {
+          "date": "2026-01-26",
+          "period": "1",
+          "status": "Present"
+        }
+      ],
+      "dms": [
+        {
+          "date": "2026-01-25",
+          "period": "1",
+          "status": "Present"
+        },
+        {
+          "date": "2026-02-15",
+          "period": "1",
+          "status": "Present"
+        }
+      ]
+    },
+    "21CSE162": {
+      "ds": [
+        {
+          "date": "2026-01-25",
+          "period": "1",
+          "status": "Present"
+        },
+        {
+          "date": "2026-01-25",
+          "period": "2",
+          "status": "Present"
+        },
+        {
+          "date": "2026-01-25",
+          "period": "5",
+          "status": "Present"
+        },
+        {
+          "date": "2026-01-26",
+          "period": "1",
+          "status": "Present"
+        }
+      ],
+      "dms": [
+        {
+          "date": "2026-01-25",
+          "period": "1",
+          "status": "Present"
+        },
+        {
+          "date": "2026-02-15",
+          "period": "1",
+          "status": "Present"
+        }
+      ]
+    },
+    "21CSE163": {
+      "ds": [
+        {
+          "date": "2026-01-25",
+          "period": "1",
+          "status": "Present"
+        },
+        {
+          "date": "2026-01-25",
+          "period": "2",
+          "status": "Present"
+        },
+        {
+          "date": "2026-01-25",
+          "period": "5",
+          "status": "Present"
+        },
+        {
+          "date": "2026-01-26",
+          "period": "1",
+          "status": "Present"
+        }
+      ],
+      "dms": [
+        {
+          "date": "2026-01-25",
+          "period": "1",
+          "status": "Present"
+        },
+        {
+          "date": "2026-02-15",
+          "period": "1",
+          "status": "Present"
+        }
+      ]
+    },
+    "21CSE164": {
+      "ds": [
+        {
+          "date": "2026-01-25",
+          "period": "1",
+          "status": "Present"
+        },
+        {
+          "date": "2026-01-25",
+          "period": "2",
+          "status": "Present"
+        },
+        {
+          "date": "2026-01-25",
+          "period": "5",
+          "status": "Present"
+        },
+        {
+          "date": "2026-01-26",
+          "period": "1",
+          "status": "Present"
+        }
+      ],
+      "dms": [
+        {
+          "date": "2026-01-25",
+          "period": "1",
+          "status": "Present"
+        },
+        {
+          "date": "2026-02-15",
+          "period": "1",
+          "status": "Present"
+        }
+      ]
+    },
+    "21CSE165": {
+      "ds": [
+        {
+          "date": "2026-01-25",
+          "period": "1",
+          "status": "Present"
+        },
+        {
+          "date": "2026-01-25",
+          "period": "2",
+          "status": "Present"
+        },
+        {
+          "date": "2026-01-25",
+          "period": "5",
+          "status": "Present"
+        },
+        {
+          "date": "2026-01-26",
+          "period": "1",
+          "status": "Present"
+        }
+      ],
+      "dms": [
+        {
+          "date": "2026-01-25",
+          "period": "1",
+          "status": "Present"
+        },
+        {
+          "date": "2026-02-15",
+          "period": "1",
+          "status": "Present"
+        }
+      ]
+    },
+    "21CSE166": {
+      "ds": [
+        {
+          "date": "2026-01-25",
+          "period": "1",
+          "status": "Present"
+        },
+        {
+          "date": "2026-01-25",
+          "period": "2",
+          "status": "Present"
+        },
+        {
+          "date": "2026-01-25",
+          "period": "5",
+          "status": "Present"
+        },
+        {
+          "date": "2026-01-26",
+          "period": "1",
+          "status": "Present"
+        }
+      ],
+      "dms": [
+        {
+          "date": "2026-01-25",
+          "period": "1",
+          "status": "Present"
+        },
+        {
+          "date": "2026-02-15",
+          "period": "1",
+          "status": "Present"
+        }
+      ]
+    },
+    "21CSE167": {
+      "ds": [
+        {
+          "date": "2026-01-25",
+          "period": "1",
+          "status": "Present"
+        },
+        {
+          "date": "2026-01-25",
+          "period": "2",
+          "status": "Present"
+        },
+        {
+          "date": "2026-01-25",
+          "period": "5",
+          "status": "Present"
+        },
+        {
+          "date": "2026-01-26",
+          "period": "1",
+          "status": "Present"
+        }
+      ],
+      "dms": [
+        {
+          "date": "2026-01-25",
+          "period": "1",
+          "status": "Present"
+        },
+        {
+          "date": "2026-02-15",
+          "period": "1",
+          "status": "Present"
+        }
+      ]
+    },
+    "21CSE168": {
+      "ds": [
+        {
+          "date": "2026-01-25",
+          "period": "1",
+          "status": "Present"
+        },
+        {
+          "date": "2026-01-25",
+          "period": "2",
+          "status": "Present"
+        },
+        {
+          "date": "2026-01-25",
+          "period": "5",
+          "status": "Present"
+        },
+        {
+          "date": "2026-01-26",
+          "period": "1",
+          "status": "Present"
+        }
+      ],
+      "dms": [
+        {
+          "date": "2026-01-25",
+          "period": "1",
+          "status": "Present"
+        },
+        {
+          "date": "2026-02-15",
+          "period": "1",
+          "status": "Present"
+        }
+      ]
+    },
+    "21CSE169": {
+      "ds": [
+        {
+          "date": "2026-01-25",
+          "period": "1",
+          "status": "Present"
+        },
+        {
+          "date": "2026-01-25",
+          "period": "2",
+          "status": "Present"
+        },
+        {
+          "date": "2026-01-25",
+          "period": "5",
+          "status": "Present"
+        },
+        {
+          "date": "2026-01-26",
+          "period": "1",
+          "status": "Present"
+        }
+      ],
+      "dms": [
+        {
+          "date": "2026-01-25",
+          "period": "1",
+          "status": "Present"
+        },
+        {
+          "date": "2026-02-15",
+          "period": "1",
+          "status": "Present"
+        }
+      ]
+    },
+    "21CSE170": {
+      "ds": [
+        {
+          "date": "2026-01-25",
+          "period": "1",
+          "status": "Present"
+        },
+        {
+          "date": "2026-01-25",
+          "period": "2",
+          "status": "Present"
+        },
+        {
+          "date": "2026-01-25",
+          "period": "5",
+          "status": "Present"
+        },
+        {
+          "date": "2026-01-26",
+          "period": "1",
+          "status": "Present"
+        }
+      ],
+      "dms": [
+        {
+          "date": "2026-01-25",
+          "period": "1",
+          "status": "Present"
+        },
+        {
+          "date": "2026-02-15",
+          "period": "1",
+          "status": "Present"
+        }
+      ]
+    },
+    "21CSE171": {
+      "ds": [
+        {
+          "date": "2026-01-25",
+          "period": "1",
+          "status": "Present"
+        },
+        {
+          "date": "2026-01-25",
+          "period": "2",
+          "status": "Present"
+        },
+        {
+          "date": "2026-01-25",
+          "period": "5",
+          "status": "Present"
+        },
+        {
+          "date": "2026-01-26",
+          "period": "1",
+          "status": "Present"
+        }
+      ],
+      "dms": [
+        {
+          "date": "2026-01-25",
+          "period": "1",
+          "status": "Present"
+        },
+        {
+          "date": "2026-02-15",
+          "period": "1",
+          "status": "Present"
+        }
+      ]
+    },
+    "21CSE172": {
+      "ds": [
+        {
+          "date": "2026-01-25",
+          "period": "1",
+          "status": "Present"
+        },
+        {
+          "date": "2026-01-25",
+          "period": "2",
+          "status": "Present"
+        },
+        {
+          "date": "2026-01-25",
+          "period": "5",
+          "status": "Present"
+        },
+        {
+          "date": "2026-01-26",
+          "period": "1",
+          "status": "Present"
+        }
+      ],
+      "dms": [
+        {
+          "date": "2026-01-25",
+          "period": "1",
+          "status": "Present"
+        },
+        {
+          "date": "2026-02-15",
+          "period": "1",
+          "status": "Present"
+        }
+      ]
+    },
+    "21CSE173": {
+      "ds": [
+        {
+          "date": "2026-01-25",
+          "period": "1",
+          "status": "Present"
+        },
+        {
+          "date": "2026-01-25",
+          "period": "2",
+          "status": "Present"
+        },
+        {
+          "date": "2026-01-25",
+          "period": "5",
+          "status": "Present"
+        },
+        {
+          "date": "2026-01-26",
+          "period": "1",
+          "status": "Present"
+        }
+      ],
+      "dms": [
+        {
+          "date": "2026-01-25",
+          "period": "1",
+          "status": "Present"
+        },
+        {
+          "date": "2026-02-15",
+          "period": "1",
+          "status": "Present"
+        }
+      ]
+    },
+    "21CSE174": {
+      "ds": [
+        {
+          "date": "2026-01-25",
+          "period": "1",
+          "status": "Present"
+        },
+        {
+          "date": "2026-01-25",
+          "period": "2",
+          "status": "Present"
+        },
+        {
+          "date": "2026-01-25",
+          "period": "5",
+          "status": "Present"
+        },
+        {
+          "date": "2026-01-26",
+          "period": "1",
+          "status": "Present"
+        }
+      ],
+      "dms": [
+        {
+          "date": "2026-01-25",
+          "period": "1",
+          "status": "Present"
+        },
+        {
+          "date": "2026-02-15",
+          "period": "1",
+          "status": "Present"
+        }
+      ]
+    },
+    "21CSE175": {
+      "ds": [
+        {
+          "date": "2026-01-25",
+          "period": "1",
+          "status": "Present"
+        },
+        {
+          "date": "2026-01-25",
+          "period": "2",
+          "status": "Present"
+        },
+        {
+          "date": "2026-01-25",
+          "period": "5",
+          "status": "Present"
+        },
+        {
+          "date": "2026-01-26",
+          "period": "1",
+          "status": "Present"
+        }
+      ],
+      "dms": [
+        {
+          "date": "2026-01-25",
+          "period": "1",
+          "status": "Present"
+        },
+        {
+          "date": "2026-02-15",
+          "period": "1",
+          "status": "Present"
+        }
+      ]
+    },
+    "21CSE176": {
+      "ds": [
+        {
+          "date": "2026-01-25",
+          "period": "1",
+          "status": "Present"
+        },
+        {
+          "date": "2026-01-25",
+          "period": "2",
+          "status": "Present"
+        },
+        {
+          "date": "2026-01-25",
+          "period": "5",
+          "status": "Present"
+        },
+        {
+          "date": "2026-01-26",
+          "period": "1",
+          "status": "Present"
+        }
+      ],
+      "dms": [
+        {
+          "date": "2026-01-25",
+          "period": "1",
+          "status": "Present"
+        },
+        {
+          "date": "2026-02-15",
+          "period": "1",
+          "status": "Present"
+        }
+      ]
+    },
+    "21CSE177": {
+      "ds": [
+        {
+          "date": "2026-01-25",
+          "period": "1",
+          "status": "Present"
+        },
+        {
+          "date": "2026-01-25",
+          "period": "2",
+          "status": "Present"
+        },
+        {
+          "date": "2026-01-25",
+          "period": "5",
+          "status": "Present"
+        },
+        {
+          "date": "2026-01-26",
+          "period": "1",
+          "status": "Present"
+        }
+      ],
+      "dms": [
+        {
+          "date": "2026-01-25",
+          "period": "1",
+          "status": "Present"
+        },
+        {
+          "date": "2026-02-15",
+          "period": "1",
+          "status": "Present"
+        }
+      ]
+    },
+    "21CSE178": {
+      "ds": [
+        {
+          "date": "2026-01-25",
+          "period": "1",
+          "status": "Present"
+        },
+        {
+          "date": "2026-01-25",
+          "period": "2",
+          "status": "Present"
+        },
+        {
+          "date": "2026-01-25",
+          "period": "5",
+          "status": "Present"
+        },
+        {
+          "date": "2026-01-26",
+          "period": "1",
+          "status": "Present"
+        }
+      ],
+      "dms": [
+        {
+          "date": "2026-01-25",
+          "period": "1",
+          "status": "Present"
+        },
+        {
+          "date": "2026-02-15",
+          "period": "1",
+          "status": "Present"
+        }
+      ]
+    },
+    "21CSE179": {
+      "ds": [
+        {
+          "date": "2026-01-25",
+          "period": "1",
+          "status": "Present"
+        },
+        {
+          "date": "2026-01-25",
+          "period": "2",
+          "status": "Present"
+        },
+        {
+          "date": "2026-01-25",
+          "period": "5",
+          "status": "Present"
+        },
+        {
+          "date": "2026-01-26",
+          "period": "1",
+          "status": "Present"
+        }
+      ],
+      "dms": [
+        {
+          "date": "2026-01-25",
+          "period": "1",
+          "status": "Present"
+        },
+        {
+          "date": "2026-02-15",
+          "period": "1",
+          "status": "Present"
+        }
+      ]
+    },
+    "21CSE180": {
+      "ds": [
+        {
+          "date": "2026-01-25",
+          "period": "1",
+          "status": "Present"
+        },
+        {
+          "date": "2026-01-25",
+          "period": "2",
+          "status": "Present"
+        },
+        {
+          "date": "2026-01-25",
+          "period": "5",
+          "status": "Present"
+        },
+        {
+          "date": "2026-01-26",
+          "period": "1",
+          "status": "Present"
+        }
+      ],
+      "dms": [
+        {
+          "date": "2026-01-25",
+          "period": "1",
+          "status": "Present"
+        },
+        {
+          "date": "2026-02-15",
+          "period": "1",
+          "status": "Present"
+        }
+      ]
+    },
+    "21CSE001": {
+      "ds": [
+        {
+          "date": "2026-01-25",
+          "period": "1",
+          "status": "Absent"
+        }
+      ]
+    },
+    "21CSE002": {
+      "ds": [
+        {
+          "date": "2026-01-25",
+          "period": "1",
+          "status": "Present"
+        }
+      ]
+    },
+    "21CSE003": {
+      "ds": [
+        {
+          "date": "2026-01-25",
+          "period": "1",
+          "status": "Absent"
+        }
+      ]
+    },
+    "21CSE004": {
+      "ds": [
+        {
+          "date": "2026-01-25",
+          "period": "1",
+          "status": "Present"
+        }
+      ]
+    },
+    "21CSE005": {
+      "ds": [
+        {
+          "date": "2026-01-25",
+          "period": "1",
+          "status": "Present"
+        }
+      ]
+    },
+    "21CSE006": {
+      "ds": [
+        {
+          "date": "2026-01-25",
+          "period": "1",
+          "status": "Present"
+        }
+      ]
+    },
+    "21CSE007": {
+      "ds": [
+        {
+          "date": "2026-01-25",
+          "period": "1",
+          "status": "Present"
+        }
+      ]
+    },
+    "21CSE008": {
+      "ds": [
+        {
+          "date": "2026-01-25",
+          "period": "1",
+          "status": "Absent"
+        }
+      ]
+    },
+    "21CSE009": {
+      "ds": [
+        {
+          "date": "2026-01-25",
+          "period": "1",
+          "status": "Present"
+        }
+      ]
+    },
+    "21CSE010": {
+      "ds": [
+        {
+          "date": "2026-01-25",
+          "period": "1",
+          "status": "Absent"
+        }
+      ]
+    },
+    "21CSE011": {
+      "ds": [
+        {
+          "date": "2026-01-25",
+          "period": "1",
+          "status": "Present"
+        }
+      ]
+    },
+    "21CSE012": {
+      "ds": [
+        {
+          "date": "2026-01-25",
+          "period": "1",
+          "status": "Present"
+        }
+      ]
+    },
+    "21CSE013": {
+      "ds": [
+        {
+          "date": "2026-01-25",
+          "period": "1",
+          "status": "Present"
+        }
+      ]
+    },
+    "21CSE014": {
+      "ds": [
+        {
+          "date": "2026-01-25",
+          "period": "1",
+          "status": "Present"
+        }
+      ]
+    },
+    "21CSE015": {
+      "ds": [
+        {
+          "date": "2026-01-25",
+          "period": "1",
+          "status": "Present"
+        }
+      ]
+    },
+    "21CSE016": {
+      "ds": [
+        {
+          "date": "2026-01-25",
+          "period": "1",
+          "status": "Present"
+        }
+      ]
+    },
+    "21CSE017": {
+      "ds": [
+        {
+          "date": "2026-01-25",
+          "period": "1",
+          "status": "Present"
+        }
+      ]
+    },
+    "21CSE018": {
+      "ds": [
+        {
+          "date": "2026-01-25",
+          "period": "1",
+          "status": "Present"
+        }
+      ]
+    },
+    "21CSE019": {
+      "ds": [
+        {
+          "date": "2026-01-25",
+          "period": "1",
+          "status": "Present"
+        }
+      ]
+    },
+    "21CSE020": {
+      "ds": [
+        {
+          "date": "2026-01-25",
+          "period": "1",
+          "status": "Present"
+        }
+      ]
+    },
+    "21CSE021": {
+      "ds": [
+        {
+          "date": "2026-01-25",
+          "period": "1",
+          "status": "Present"
+        }
+      ]
+    },
+    "21CSE022": {
+      "ds": [
+        {
+          "date": "2026-01-25",
+          "period": "1",
+          "status": "Present"
+        }
+      ]
+    },
+    "21CSE023": {
+      "ds": [
+        {
+          "date": "2026-01-25",
+          "period": "1",
+          "status": "Present"
+        }
+      ]
+    },
+    "21CSE024": {
+      "ds": [
+        {
+          "date": "2026-01-25",
+          "period": "1",
+          "status": "Present"
+        }
+      ]
+    },
+    "21CSE025": {
+      "ds": [
+        {
+          "date": "2026-01-25",
+          "period": "1",
+          "status": "Present"
+        }
+      ]
+    },
+    "21CSE026": {
+      "ds": [
+        {
+          "date": "2026-01-25",
+          "period": "1",
+          "status": "Present"
+        }
+      ]
+    },
+    "21CSE027": {
+      "ds": [
+        {
+          "date": "2026-01-25",
+          "period": "1",
+          "status": "Present"
+        }
+      ]
+    },
+    "21CSE028": {
+      "ds": [
+        {
+          "date": "2026-01-25",
+          "period": "1",
+          "status": "Present"
+        }
+      ]
+    },
+    "21CSE029": {
+      "ds": [
+        {
+          "date": "2026-01-25",
+          "period": "1",
+          "status": "Present"
+        }
+      ]
+    },
+    "21CSE030": {
+      "ds": [
+        {
+          "date": "2026-01-25",
+          "period": "1",
+          "status": "Present"
+        }
+      ]
+    },
+    "21CSE031": {
+      "ds": [
+        {
+          "date": "2026-01-25",
+          "period": "1",
+          "status": "Present"
+        }
+      ]
+    },
+    "21CSE032": {
+      "ds": [
+        {
+          "date": "2026-01-25",
+          "period": "1",
+          "status": "Present"
+        }
+      ]
+    },
+    "21CSE033": {
+      "ds": [
+        {
+          "date": "2026-01-25",
+          "period": "1",
+          "status": "Absent"
+        }
+      ]
+    },
+    "21CSE034": {
+      "ds": [
+        {
+          "date": "2026-01-25",
+          "period": "1",
+          "status": "Present"
+        }
+      ]
+    },
+    "21CSE035": {
+      "ds": [
+        {
+          "date": "2026-01-25",
+          "period": "1",
+          "status": "Present"
+        }
+      ]
+    },
+    "21CSE036": {
+      "ds": [
+        {
+          "date": "2026-01-25",
+          "period": "1",
+          "status": "Present"
+        }
+      ]
+    },
+    "21CSE037": {
+      "ds": [
+        {
+          "date": "2026-01-25",
+          "period": "1",
+          "status": "Present"
+        }
+      ]
+    },
+    "21CSE038": {
+      "ds": [
+        {
+          "date": "2026-01-25",
+          "period": "1",
+          "status": "Present"
+        }
+      ]
+    },
+    "21CSE039": {
+      "ds": [
+        {
+          "date": "2026-01-25",
+          "period": "1",
+          "status": "Present"
+        }
+      ]
+    },
+    "21CSE040": {
+      "ds": [
+        {
+          "date": "2026-01-25",
+          "period": "1",
+          "status": "Present"
+        }
+      ]
+    },
+    "21CSE041": {
+      "ds": [
+        {
+          "date": "2026-01-25",
+          "period": "1",
+          "status": "Present"
+        }
+      ]
+    },
+    "21CSE042": {
+      "ds": [
+        {
+          "date": "2026-01-25",
+          "period": "1",
+          "status": "Present"
+        }
+      ]
+    },
+    "21CSE043": {
+      "ds": [
+        {
+          "date": "2026-01-25",
+          "period": "1",
+          "status": "Present"
+        }
+      ]
+    },
+    "21CSE044": {
+      "ds": [
+        {
+          "date": "2026-01-25",
+          "period": "1",
+          "status": "Present"
+        }
+      ]
+    },
+    "21CSE045": {
+      "ds": [
+        {
+          "date": "2026-01-25",
+          "period": "1",
+          "status": "Present"
+        }
+      ]
+    },
+    "21CSE046": {
+      "ds": [
+        {
+          "date": "2026-01-25",
+          "period": "1",
+          "status": "Present"
+        }
+      ]
+    },
+    "21CSE047": {
+      "ds": [
+        {
+          "date": "2026-01-25",
+          "period": "1",
+          "status": "Present"
+        }
+      ]
+    },
+    "21CSE048": {
+      "ds": [
+        {
+          "date": "2026-01-25",
+          "period": "1",
+          "status": "Present"
+        }
+      ]
+    },
+    "21CSE049": {
+      "ds": [
+        {
+          "date": "2026-01-25",
+          "period": "1",
+          "status": "Present"
+        }
+      ]
+    },
+    "21CSE050": {
+      "ds": [
+        {
+          "date": "2026-01-25",
+          "period": "1",
+          "status": "Present"
+        }
+      ]
+    },
+    "21CSE051": {
+      "ds": [
+        {
+          "date": "2026-01-25",
+          "period": "1",
+          "status": "Present"
+        }
+      ]
+    },
+    "21CSE052": {
+      "ds": [
+        {
+          "date": "2026-01-25",
+          "period": "1",
+          "status": "Present"
+        }
+      ]
+    },
+    "21CSE053": {
+      "ds": [
+        {
+          "date": "2026-01-25",
+          "period": "1",
+          "status": "Present"
+        }
+      ]
+    },
+    "21CSE054": {
+      "ds": [
+        {
+          "date": "2026-01-25",
+          "period": "1",
+          "status": "Present"
+        }
+      ]
+    },
+    "21CSE055": {
+      "ds": [
+        {
+          "date": "2026-01-25",
+          "period": "1",
+          "status": "Present"
+        }
+      ]
+    },
+    "21CSE056": {
+      "ds": [
+        {
+          "date": "2026-01-25",
+          "period": "1",
+          "status": "Present"
+        }
+      ]
+    },
+    "21CSE057": {
+      "ds": [
+        {
+          "date": "2026-01-25",
+          "period": "1",
+          "status": "Present"
+        }
+      ]
+    },
+    "21CSE058": {
+      "ds": [
+        {
+          "date": "2026-01-25",
+          "period": "1",
+          "status": "Present"
+        }
+      ]
+    },
+    "21CSE059": {
+      "ds": [
+        {
+          "date": "2026-01-25",
+          "period": "1",
+          "status": "Present"
+        }
+      ]
+    },
+    "21CSE060": {
+      "ds": [
+        {
+          "date": "2026-01-25",
+          "period": "1",
+          "status": "Present"
+        }
+      ]
+    },
+    "21CSE061": {
+      "ds": [
+        {
+          "date": "2026-01-26",
+          "period": "1",
+          "status": "Present"
+        }
+      ],
+      "daa": [
+        {
+          "date": "2026-01-26",
+          "period": "3",
+          "status": "Present"
+        }
+      ]
+    },
+    "21CSE062": {
+      "ds": [
+        {
+          "date": "2026-01-26",
+          "period": "1",
+          "status": "Absent"
+        }
+      ],
+      "daa": [
+        {
+          "date": "2026-01-26",
+          "period": "3",
+          "status": "Absent"
+        }
+      ]
+    },
+    "21CSE063": {
+      "ds": [
+        {
+          "date": "2026-01-26",
+          "period": "1",
+          "status": "Present"
+        }
+      ],
+      "daa": [
+        {
+          "date": "2026-01-26",
+          "period": "3",
+          "status": "Present"
+        }
+      ]
+    },
+    "21CSE064": {
+      "ds": [
+        {
+          "date": "2026-01-26",
+          "period": "1",
+          "status": "Present"
+        }
+      ],
+      "daa": [
+        {
+          "date": "2026-01-26",
+          "period": "3",
+          "status": "Present"
+        }
+      ]
+    },
+    "21CSE065": {
+      "ds": [
+        {
+          "date": "2026-01-26",
+          "period": "1",
+          "status": "Present"
+        }
+      ],
+      "daa": [
+        {
+          "date": "2026-01-26",
+          "period": "3",
+          "status": "Present"
+        }
+      ]
+    },
+    "21CSE066": {
+      "ds": [
+        {
+          "date": "2026-01-26",
+          "period": "1",
+          "status": "Present"
+        }
+      ],
+      "daa": [
+        {
+          "date": "2026-01-26",
+          "period": "3",
+          "status": "Present"
+        }
+      ]
+    },
+    "21CSE067": {
+      "ds": [
+        {
+          "date": "2026-01-26",
+          "period": "1",
+          "status": "Present"
+        }
+      ],
+      "daa": [
+        {
+          "date": "2026-01-26",
+          "period": "3",
+          "status": "Present"
+        }
+      ]
+    },
+    "21CSE068": {
+      "ds": [
+        {
+          "date": "2026-01-26",
+          "period": "1",
+          "status": "Present"
+        }
+      ],
+      "daa": [
+        {
+          "date": "2026-01-26",
+          "period": "3",
+          "status": "Absent"
+        }
+      ]
+    },
+    "21CSE069": {
+      "ds": [
+        {
+          "date": "2026-01-26",
+          "period": "1",
+          "status": "Present"
+        }
+      ],
+      "daa": [
+        {
+          "date": "2026-01-26",
+          "period": "3",
+          "status": "Absent"
+        }
+      ]
+    },
+    "21CSE070": {
+      "ds": [
+        {
+          "date": "2026-01-26",
+          "period": "1",
+          "status": "Present"
+        }
+      ],
+      "daa": [
+        {
+          "date": "2026-01-26",
+          "period": "3",
+          "status": "Present"
+        }
+      ]
+    },
+    "21CSE071": {
+      "ds": [
+        {
+          "date": "2026-01-26",
+          "period": "1",
+          "status": "Present"
+        }
+      ],
+      "daa": [
+        {
+          "date": "2026-01-26",
+          "period": "3",
+          "status": "Present"
+        }
+      ]
+    },
+    "21CSE072": {
+      "ds": [
+        {
+          "date": "2026-01-26",
+          "period": "1",
+          "status": "Present"
+        }
+      ],
+      "daa": [
+        {
+          "date": "2026-01-26",
+          "period": "3",
+          "status": "Present"
+        }
+      ]
+    },
+    "21CSE073": {
+      "ds": [
+        {
+          "date": "2026-01-26",
+          "period": "1",
+          "status": "Present"
+        }
+      ],
+      "daa": [
+        {
+          "date": "2026-01-26",
+          "period": "3",
+          "status": "Present"
+        }
+      ]
+    },
+    "21CSE074": {
+      "ds": [
+        {
+          "date": "2026-01-26",
+          "period": "1",
+          "status": "Present"
+        }
+      ],
+      "daa": [
+        {
+          "date": "2026-01-26",
+          "period": "3",
+          "status": "Present"
+        }
+      ]
+    },
+    "21CSE075": {
+      "ds": [
+        {
+          "date": "2026-01-26",
+          "period": "1",
+          "status": "Present"
+        }
+      ],
+      "daa": [
+        {
+          "date": "2026-01-26",
+          "period": "3",
+          "status": "Present"
+        }
+      ]
+    },
+    "21CSE076": {
+      "ds": [
+        {
+          "date": "2026-01-26",
+          "period": "1",
+          "status": "Present"
+        }
+      ],
+      "daa": [
+        {
+          "date": "2026-01-26",
+          "period": "3",
+          "status": "Present"
+        }
+      ]
+    },
+    "21CSE077": {
+      "ds": [
+        {
+          "date": "2026-01-26",
+          "period": "1",
+          "status": "Present"
+        }
+      ],
+      "daa": [
+        {
+          "date": "2026-01-26",
+          "period": "3",
+          "status": "Present"
+        }
+      ]
+    },
+    "21CSE078": {
+      "ds": [
+        {
+          "date": "2026-01-26",
+          "period": "1",
+          "status": "Present"
+        }
+      ],
+      "daa": [
+        {
+          "date": "2026-01-26",
+          "period": "3",
+          "status": "Present"
+        }
+      ]
+    },
+    "21CSE079": {
+      "ds": [
+        {
+          "date": "2026-01-26",
+          "period": "1",
+          "status": "Present"
+        }
+      ],
+      "daa": [
+        {
+          "date": "2026-01-26",
+          "period": "3",
+          "status": "Present"
+        }
+      ]
+    },
+    "21CSE080": {
+      "ds": [
+        {
+          "date": "2026-01-26",
+          "period": "1",
+          "status": "Present"
+        }
+      ],
+      "daa": [
+        {
+          "date": "2026-01-26",
+          "period": "3",
+          "status": "Present"
+        }
+      ]
+    },
+    "21CSE081": {
+      "ds": [
+        {
+          "date": "2026-01-26",
+          "period": "1",
+          "status": "Present"
+        }
+      ],
+      "daa": [
+        {
+          "date": "2026-01-26",
+          "period": "3",
+          "status": "Present"
+        }
+      ]
+    },
+    "21CSE082": {
+      "ds": [
+        {
+          "date": "2026-01-26",
+          "period": "1",
+          "status": "Present"
+        }
+      ],
+      "daa": [
+        {
+          "date": "2026-01-26",
+          "period": "3",
+          "status": "Present"
+        }
+      ]
+    },
+    "21CSE083": {
+      "ds": [
+        {
+          "date": "2026-01-26",
+          "period": "1",
+          "status": "Present"
+        }
+      ],
+      "daa": [
+        {
+          "date": "2026-01-26",
+          "period": "3",
+          "status": "Present"
+        }
+      ]
+    },
+    "21CSE084": {
+      "ds": [
+        {
+          "date": "2026-01-26",
+          "period": "1",
+          "status": "Present"
+        }
+      ],
+      "daa": [
+        {
+          "date": "2026-01-26",
+          "period": "3",
+          "status": "Present"
+        }
+      ]
+    },
+    "21CSE085": {
+      "ds": [
+        {
+          "date": "2026-01-26",
+          "period": "1",
+          "status": "Present"
+        }
+      ],
+      "daa": [
+        {
+          "date": "2026-01-26",
+          "period": "3",
+          "status": "Present"
+        }
+      ]
+    },
+    "21CSE086": {
+      "ds": [
+        {
+          "date": "2026-01-26",
+          "period": "1",
+          "status": "Present"
+        }
+      ],
+      "daa": [
+        {
+          "date": "2026-01-26",
+          "period": "3",
+          "status": "Present"
+        }
+      ]
+    },
+    "21CSE087": {
+      "ds": [
+        {
+          "date": "2026-01-26",
+          "period": "1",
+          "status": "Present"
+        }
+      ],
+      "daa": [
+        {
+          "date": "2026-01-26",
+          "period": "3",
+          "status": "Present"
+        }
+      ]
+    },
+    "21CSE088": {
+      "ds": [
+        {
+          "date": "2026-01-26",
+          "period": "1",
+          "status": "Present"
+        }
+      ],
+      "daa": [
+        {
+          "date": "2026-01-26",
+          "period": "3",
+          "status": "Present"
+        }
+      ]
+    },
+    "21CSE089": {
+      "ds": [
+        {
+          "date": "2026-01-26",
+          "period": "1",
+          "status": "Present"
+        }
+      ],
+      "daa": [
+        {
+          "date": "2026-01-26",
+          "period": "3",
+          "status": "Present"
+        }
+      ]
+    },
+    "21CSE090": {
+      "ds": [
+        {
+          "date": "2026-01-26",
+          "period": "1",
+          "status": "Present"
+        }
+      ],
+      "daa": [
+        {
+          "date": "2026-01-26",
+          "period": "3",
+          "status": "Present"
+        }
+      ]
+    },
+    "21CSE091": {
+      "ds": [
+        {
+          "date": "2026-01-26",
+          "period": "1",
+          "status": "Present"
+        }
+      ],
+      "daa": [
+        {
+          "date": "2026-01-26",
+          "period": "3",
+          "status": "Present"
+        }
+      ]
+    },
+    "21CSE092": {
+      "ds": [
+        {
+          "date": "2026-01-26",
+          "period": "1",
+          "status": "Present"
+        }
+      ],
+      "daa": [
+        {
+          "date": "2026-01-26",
+          "period": "3",
+          "status": "Present"
+        }
+      ]
+    },
+    "21CSE093": {
+      "ds": [
+        {
+          "date": "2026-01-26",
+          "period": "1",
+          "status": "Present"
+        }
+      ],
+      "daa": [
+        {
+          "date": "2026-01-26",
+          "period": "3",
+          "status": "Present"
+        }
+      ]
+    },
+    "21CSE094": {
+      "ds": [
+        {
+          "date": "2026-01-26",
+          "period": "1",
+          "status": "Present"
+        }
+      ],
+      "daa": [
+        {
+          "date": "2026-01-26",
+          "period": "3",
+          "status": "Present"
+        }
+      ]
+    },
+    "21CSE095": {
+      "ds": [
+        {
+          "date": "2026-01-26",
+          "period": "1",
+          "status": "Present"
+        }
+      ],
+      "daa": [
+        {
+          "date": "2026-01-26",
+          "period": "3",
+          "status": "Present"
+        }
+      ]
+    },
+    "21CSE096": {
+      "ds": [
+        {
+          "date": "2026-01-26",
+          "period": "1",
+          "status": "Present"
+        }
+      ],
+      "daa": [
+        {
+          "date": "2026-01-26",
+          "period": "3",
+          "status": "Present"
+        }
+      ]
+    },
+    "21CSE097": {
+      "ds": [
+        {
+          "date": "2026-01-26",
+          "period": "1",
+          "status": "Present"
+        }
+      ],
+      "daa": [
+        {
+          "date": "2026-01-26",
+          "period": "3",
+          "status": "Present"
+        }
+      ]
+    },
+    "21CSE098": {
+      "ds": [
+        {
+          "date": "2026-01-26",
+          "period": "1",
+          "status": "Present"
+        }
+      ],
+      "daa": [
+        {
+          "date": "2026-01-26",
+          "period": "3",
+          "status": "Present"
+        }
+      ]
+    },
+    "21CSE099": {
+      "ds": [
+        {
+          "date": "2026-01-26",
+          "period": "1",
+          "status": "Present"
+        }
+      ],
+      "daa": [
+        {
+          "date": "2026-01-26",
+          "period": "3",
+          "status": "Present"
+        }
+      ]
+    },
+    "21CSE100": {
+      "ds": [
+        {
+          "date": "2026-01-26",
+          "period": "1",
+          "status": "Present"
+        }
+      ],
+      "daa": [
+        {
+          "date": "2026-01-26",
+          "period": "3",
+          "status": "Present"
+        }
+      ]
+    },
+    "21CSE101": {
+      "ds": [
+        {
+          "date": "2026-01-26",
+          "period": "1",
+          "status": "Present"
+        }
+      ],
+      "daa": [
+        {
+          "date": "2026-01-26",
+          "period": "3",
+          "status": "Present"
+        }
+      ]
+    },
+    "21CSE102": {
+      "ds": [
+        {
+          "date": "2026-01-26",
+          "period": "1",
+          "status": "Present"
+        }
+      ],
+      "daa": [
+        {
+          "date": "2026-01-26",
+          "period": "3",
+          "status": "Present"
+        }
+      ]
+    },
+    "21CSE103": {
+      "ds": [
+        {
+          "date": "2026-01-26",
+          "period": "1",
+          "status": "Present"
+        }
+      ],
+      "daa": [
+        {
+          "date": "2026-01-26",
+          "period": "3",
+          "status": "Present"
+        }
+      ]
+    },
+    "21CSE104": {
+      "ds": [
+        {
+          "date": "2026-01-26",
+          "period": "1",
+          "status": "Present"
+        }
+      ],
+      "daa": [
+        {
+          "date": "2026-01-26",
+          "period": "3",
+          "status": "Present"
+        }
+      ]
+    },
+    "21CSE105": {
+      "ds": [
+        {
+          "date": "2026-01-26",
+          "period": "1",
+          "status": "Present"
+        }
+      ],
+      "daa": [
+        {
+          "date": "2026-01-26",
+          "period": "3",
+          "status": "Present"
+        }
+      ]
+    },
+    "21CSE106": {
+      "ds": [
+        {
+          "date": "2026-01-26",
+          "period": "1",
+          "status": "Present"
+        }
+      ],
+      "daa": [
+        {
+          "date": "2026-01-26",
+          "period": "3",
+          "status": "Present"
+        }
+      ]
+    },
+    "21CSE107": {
+      "ds": [
+        {
+          "date": "2026-01-26",
+          "period": "1",
+          "status": "Present"
+        }
+      ],
+      "daa": [
+        {
+          "date": "2026-01-26",
+          "period": "3",
+          "status": "Present"
+        }
+      ]
+    },
+    "21CSE108": {
+      "ds": [
+        {
+          "date": "2026-01-26",
+          "period": "1",
+          "status": "Present"
+        }
+      ],
+      "daa": [
+        {
+          "date": "2026-01-26",
+          "period": "3",
+          "status": "Present"
+        }
+      ]
+    },
+    "21CSE109": {
+      "ds": [
+        {
+          "date": "2026-01-26",
+          "period": "1",
+          "status": "Present"
+        }
+      ],
+      "daa": [
+        {
+          "date": "2026-01-26",
+          "period": "3",
+          "status": "Present"
+        }
+      ]
+    },
+    "21CSE110": {
+      "ds": [
+        {
+          "date": "2026-01-26",
+          "period": "1",
+          "status": "Present"
+        }
+      ],
+      "daa": [
+        {
+          "date": "2026-01-26",
+          "period": "3",
+          "status": "Present"
+        }
+      ]
+    },
+    "21CSE111": {
+      "ds": [
+        {
+          "date": "2026-01-26",
+          "period": "1",
+          "status": "Present"
+        }
+      ],
+      "daa": [
+        {
+          "date": "2026-01-26",
+          "period": "3",
+          "status": "Present"
+        }
+      ]
+    },
+    "21CSE112": {
+      "ds": [
+        {
+          "date": "2026-01-26",
+          "period": "1",
+          "status": "Present"
+        }
+      ],
+      "daa": [
+        {
+          "date": "2026-01-26",
+          "period": "3",
+          "status": "Present"
+        }
+      ]
+    },
+    "21CSE113": {
+      "ds": [
+        {
+          "date": "2026-01-26",
+          "period": "1",
+          "status": "Present"
+        }
+      ],
+      "daa": [
+        {
+          "date": "2026-01-26",
+          "period": "3",
+          "status": "Present"
+        }
+      ]
+    },
+    "21CSE114": {
+      "ds": [
+        {
+          "date": "2026-01-26",
+          "period": "1",
+          "status": "Present"
+        }
+      ],
+      "daa": [
+        {
+          "date": "2026-01-26",
+          "period": "3",
+          "status": "Present"
+        }
+      ]
+    },
+    "21CSE115": {
+      "ds": [
+        {
+          "date": "2026-01-26",
+          "period": "1",
+          "status": "Present"
+        }
+      ],
+      "daa": [
+        {
+          "date": "2026-01-26",
+          "period": "3",
+          "status": "Present"
+        }
+      ]
+    },
+    "21CSE116": {
+      "ds": [
+        {
+          "date": "2026-01-26",
+          "period": "1",
+          "status": "Present"
+        }
+      ],
+      "daa": [
+        {
+          "date": "2026-01-26",
+          "period": "3",
+          "status": "Present"
+        }
+      ]
+    },
+    "21CSE117": {
+      "ds": [
+        {
+          "date": "2026-01-26",
+          "period": "1",
+          "status": "Present"
+        }
+      ],
+      "daa": [
+        {
+          "date": "2026-01-26",
+          "period": "3",
+          "status": "Present"
+        }
+      ]
+    },
+    "21CSE118": {
+      "ds": [
+        {
+          "date": "2026-01-26",
+          "period": "1",
+          "status": "Present"
+        }
+      ],
+      "daa": [
+        {
+          "date": "2026-01-26",
+          "period": "3",
+          "status": "Present"
+        }
+      ]
+    },
+    "21CSE119": {
+      "ds": [
+        {
+          "date": "2026-01-26",
+          "period": "1",
+          "status": "Present"
+        }
+      ],
+      "daa": [
+        {
+          "date": "2026-01-26",
+          "period": "3",
+          "status": "Present"
+        }
+      ]
+    },
+    "21CSE120": {
+      "ds": [
+        {
+          "date": "2026-01-26",
+          "period": "1",
+          "status": "Present"
+        }
+      ],
+      "daa": [
+        {
+          "date": "2026-01-26",
+          "period": "3",
+          "status": "Present"
+        }
+      ]
+    },
+    "21BCA7501": {
+      "daa": [
+        {
+          "date": "2026-01-29",
+          "period": "1",
+          "status": "Present"
+        }
+      ]
+    },
+    "21BCA7502": {
+      "daa": [
+        {
+          "date": "2026-01-29",
+          "period": "1",
+          "status": "Present"
+        }
+      ]
+    },
+    "21BCA7503": {
+      "daa": [
+        {
+          "date": "2026-01-29",
+          "period": "1",
+          "status": "Present"
+        }
+      ]
+    },
+    "21BCA7504": {
+      "daa": [
+        {
+          "date": "2026-01-29",
+          "period": "1",
+          "status": "Present"
+        }
+      ]
+    },
+    "21BCA7505": {
+      "daa": [
+        {
+          "date": "2026-01-29",
+          "period": "1",
+          "status": "Present"
+        }
+      ]
+    },
+    "21BCA7506": {
+      "daa": [
+        {
+          "date": "2026-01-29",
+          "period": "1",
+          "status": "Present"
+        }
+      ]
+    },
+    "21BCA7507": {
+      "daa": [
+        {
+          "date": "2026-01-29",
+          "period": "1",
+          "status": "Present"
+        }
+      ]
+    },
+    "21BCA7508": {
+      "daa": [
+        {
+          "date": "2026-01-29",
+          "period": "1",
+          "status": "Present"
+        }
+      ]
+    },
+    "21BCA7509": {
+      "daa": [
+        {
+          "date": "2026-01-29",
+          "period": "1",
+          "status": "Present"
+        }
+      ]
+    },
+    "21BCA7510": {
+      "daa": [
+        {
+          "date": "2026-01-29",
+          "period": "1",
+          "status": "Present"
+        }
+      ]
+    },
+    "21BCA7511": {
+      "daa": [
+        {
+          "date": "2026-01-29",
+          "period": "1",
+          "status": "Present"
+        }
+      ]
+    },
+    "21BCA7512": {
+      "daa": [
+        {
+          "date": "2026-01-29",
+          "period": "1",
+          "status": "Present"
+        }
+      ]
+    },
+    "21BCA7513": {
+      "daa": [
+        {
+          "date": "2026-01-29",
+          "period": "1",
+          "status": "Present"
+        }
+      ]
+    },
+    "21BCA7514": {
+      "daa": [
+        {
+          "date": "2026-01-29",
+          "period": "1",
+          "status": "Present"
+        }
+      ]
+    },
+    "21BCA7515": {
+      "daa": [
+        {
+          "date": "2026-01-29",
+          "period": "1",
+          "status": "Present"
+        }
+      ]
+    },
+    "21BCA7516": {
+      "daa": [
+        {
+          "date": "2026-01-29",
+          "period": "1",
+          "status": "Present"
+        }
+      ]
+    },
+    "21BCA7517": {
+      "daa": [
+        {
+          "date": "2026-01-29",
+          "period": "1",
+          "status": "Present"
+        }
+      ]
+    },
+    "21BCA7518": {
+      "daa": [
+        {
+          "date": "2026-01-29",
+          "period": "1",
+          "status": "Present"
+        }
+      ]
+    },
+    "21BCA7519": {
+      "daa": [
+        {
+          "date": "2026-01-29",
+          "period": "1",
+          "status": "Present"
+        }
+      ]
+    },
+    "21BCA7520": {
+      "daa": [
+        {
+          "date": "2026-01-29",
+          "period": "1",
+          "status": "Present"
+        }
+      ]
+    },
+    "21BCA7521": {
+      "daa": [
+        {
+          "date": "2026-01-29",
+          "period": "1",
+          "status": "Present"
+        }
+      ]
+    },
+    "21BCA7522": {
+      "daa": [
+        {
+          "date": "2026-01-29",
+          "period": "1",
+          "status": "Present"
+        }
+      ]
+    },
+    "21BCA7523": {
+      "daa": [
+        {
+          "date": "2026-01-29",
+          "period": "1",
+          "status": "Present"
+        }
+      ]
+    },
+    "21BCA7524": {
+      "daa": [
+        {
+          "date": "2026-01-29",
+          "period": "1",
+          "status": "Present"
+        }
+      ]
+    },
+    "21BCA7525": {
+      "daa": [
+        {
+          "date": "2026-01-29",
+          "period": "1",
+          "status": "Present"
+        }
+      ]
+    },
+    "21BCA7526": {
+      "daa": [
+        {
+          "date": "2026-01-29",
+          "period": "1",
+          "status": "Present"
+        }
+      ]
+    },
+    "21BCA7527": {
+      "daa": [
+        {
+          "date": "2026-01-29",
+          "period": "1",
+          "status": "Present"
+        }
+      ]
+    },
+    "21BCA7528": {
+      "daa": [
+        {
+          "date": "2026-01-29",
+          "period": "1",
+          "status": "Present"
+        }
+      ]
+    },
+    "21BCA7529": {
+      "daa": [
+        {
+          "date": "2026-01-29",
+          "period": "1",
+          "status": "Present"
+        }
+      ]
+    },
+    "21BCA7530": {
+      "daa": [
+        {
+          "date": "2026-01-29",
+          "period": "1",
+          "status": "Present"
+        }
+      ]
+    },
+    "21BCA7531": {
+      "daa": [
+        {
+          "date": "2026-01-29",
+          "period": "1",
+          "status": "Present"
+        }
+      ]
+    },
+    "21BCA7532": {
+      "daa": [
+        {
+          "date": "2026-01-29",
+          "period": "1",
+          "status": "Present"
+        }
+      ]
+    },
+    "21BCA7533": {
+      "daa": [
+        {
+          "date": "2026-01-29",
+          "period": "1",
+          "status": "Absent"
+        }
+      ]
+    },
+    "21BCA7534": {
+      "daa": [
+        {
+          "date": "2026-01-29",
+          "period": "1",
+          "status": "Present"
+        }
+      ]
+    },
+    "21BCA7535": {
+      "daa": [
+        {
+          "date": "2026-01-29",
+          "period": "1",
+          "status": "Present"
+        }
+      ]
+    },
+    "21BCA7536": {
+      "daa": [
+        {
+          "date": "2026-01-29",
+          "period": "1",
+          "status": "Present"
+        }
+      ]
+    },
+    "21BCA7537": {
+      "daa": [
+        {
+          "date": "2026-01-29",
+          "period": "1",
+          "status": "Present"
+        }
+      ]
+    },
+    "21BCA7538": {
+      "daa": [
+        {
+          "date": "2026-01-29",
+          "period": "1",
+          "status": "Present"
+        }
+      ]
+    },
+    "21BCA7539": {
+      "daa": [
+        {
+          "date": "2026-01-29",
+          "period": "1",
+          "status": "Present"
+        }
+      ]
+    },
+    "21BCA7540": {
+      "daa": [
+        {
+          "date": "2026-01-29",
+          "period": "1",
+          "status": "Present"
+        }
+      ]
+    },
+    "21BCA7541": {
+      "daa": [
+        {
+          "date": "2026-01-29",
+          "period": "1",
+          "status": "Present"
+        }
+      ]
+    },
+    "21BCA7542": {
+      "daa": [
+        {
+          "date": "2026-01-29",
+          "period": "1",
+          "status": "Present"
+        }
+      ]
+    },
+    "21BCA7543": {
+      "daa": [
+        {
+          "date": "2026-01-29",
+          "period": "1",
+          "status": "Present"
+        }
+      ]
+    },
+    "21BCA7544": {
+      "daa": [
+        {
+          "date": "2026-01-29",
+          "period": "1",
+          "status": "Present"
+        }
+      ]
+    },
+    "21BCA7545": {
+      "daa": [
+        {
+          "date": "2026-01-29",
+          "period": "1",
+          "status": "Present"
+        }
+      ]
+    },
+    "21BCA7546": {
+      "daa": [
+        {
+          "date": "2026-01-29",
+          "period": "1",
+          "status": "Present"
+        }
+      ]
+    },
+    "21BCA7547": {
+      "daa": [
+        {
+          "date": "2026-01-29",
+          "period": "1",
+          "status": "Present"
+        }
+      ]
+    },
+    "21BCA7548": {
+      "daa": [
+        {
+          "date": "2026-01-29",
+          "period": "1",
+          "status": "Present"
+        }
+      ]
+    },
+    "21BCA7549": {
+      "daa": [
+        {
+          "date": "2026-01-29",
+          "period": "1",
+          "status": "Present"
+        }
+      ]
+    },
+    "21BCA7550": {
+      "daa": [
+        {
+          "date": "2026-01-29",
+          "period": "1",
+          "status": "Present"
+        }
+      ]
+    },
+    "21BCA7551": {
+      "daa": [
+        {
+          "date": "2026-01-29",
+          "period": "1",
+          "status": "Present"
+        }
+      ]
+    },
+    "21BCA7552": {
+      "daa": [
+        {
+          "date": "2026-01-29",
+          "period": "1",
+          "status": "Present"
+        }
+      ]
+    },
+    "21BCA7553": {
+      "daa": [
+        {
+          "date": "2026-01-29",
+          "period": "1",
+          "status": "Present"
+        }
+      ]
+    },
+    "21BCA7554": {
+      "daa": [
+        {
+          "date": "2026-01-29",
+          "period": "1",
+          "status": "Present"
+        }
+      ]
+    },
+    "21BCA7555": {
+      "daa": [
+        {
+          "date": "2026-01-29",
+          "period": "1",
+          "status": "Present"
+        }
+      ]
+    },
+    "21BCA7556": {
+      "daa": [
+        {
+          "date": "2026-01-29",
+          "period": "1",
+          "status": "Present"
+        }
+      ]
+    },
+    "21BCA7557": {
+      "daa": [
+        {
+          "date": "2026-01-29",
+          "period": "1",
+          "status": "Present"
+        }
+      ]
+    },
+    "21BCA7558": {
+      "daa": [
+        {
+          "date": "2026-01-29",
+          "period": "1",
+          "status": "Present"
+        }
+      ]
+    },
+    "21BCA7559": {
+      "daa": [
+        {
+          "date": "2026-01-29",
+          "period": "1",
+          "status": "Present"
+        }
+      ]
+    },
+    "21BCA7560": {
+      "daa": [
+        {
+          "date": "2026-01-29",
+          "period": "1",
+          "status": "Present"
+        }
+      ]
+    }
+  },
+  "locks": {
+    "BBA-A-accounts-1-2026-01-25": true,
+    "BBA-A-accounts-4-2026-01-25": true,
+    "CSE-D-ds-1-2026-01-25": true,
+    "CSE-D-ds-4-2026-01-25": true,
+    "CSE-D-ds-7-2026-01-25": true,
+    "CSE-C-ds-1-2026-01-25": true,
+    "CSE-C-ds-2-2026-01-25": true,
+    "CSE-C-ds-5-2026-01-25": true,
+    "CSE-C-dms-1-2026-01-25": true,
+    "CSE-A-ds-1-2026-01-25": true,
+    "CSE-D-fp-5-2026-01-25": true,
+    "CSE-C-ds-1-2026-01-26": true,
+    "CSE-B-ds-1-2026-01-26": true,
+    "CSE-B-daa-3-2026-01-26": true,
+    "BCA-F-daa-1-2026-01-29": true,
+    "CSE-D-daa-1-2026-02-09": true,
+    "CSE-C-dms-1-2026-02-15": true
+  }
+}
